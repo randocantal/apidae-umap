@@ -272,6 +272,25 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    2.453837,
+                    45.160684
+                ]
+            },
+            "properties": {
+                "nom": "Le Monzola",
+                "description": "Maison typique dans le bourg à 4km de Salers (850m d'altitude). Chambres d'hôtes avec restaurant sur place.\r\nSalle de lecture, TV, Terrasse, Parking.",
+                "adresse": "Le Bourg 15140 Saint-Bonnet-de-Salers",
+                "telephone": "",
+                "email": "romane.corlay@live.fr",
+                "site_web": "",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/234/22/2103018.jpg"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     2.283665,
                     45.154706
                 ]
@@ -1304,8 +1323,8 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes Chez MaryElise",
-                "description": "Maison d'hôtes Chez MaryElise : Simplicité, Calme , Authenticité ... Juste l'essentiel pour se ressourcer.",
-                "adresse": "15 rue du Serger, Lieu-dit Le Serget 15400 Le Claux",
+                "description": "Maison d'hôtes Chez MaryElise : simplicité, calme , authenticité... Juste l'essentiel pour se ressourcer.",
+                "adresse": "15 rue du Serger 15400 Le Claux",
                 "telephone": "06 45 08 42 63",
                 "email": "chezmaryelise@gmail.com",
                 "site_web": "https://www.chezmaryelise.fr",
