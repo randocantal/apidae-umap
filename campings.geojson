@@ -1583,25 +1583,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    2.309943,
-                    45.075568
-                ]
-            },
-            "properties": {
-                "nom": "Le moulin des 13 vents",
-                "description": "Camping pour 25 personnes à SAINT-MARTIN-CANTALES",
-                "adresse": "1 chemin de la Vige 15140 Saint-Martin-Cantalès",
-                "telephone": "06 98 64 99 04",
-                "email": "nick@lemoulindes13vents.fr",
-                "site_web": "",
-                "photo": ""
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     2.22899,
                     44.935703
                 ]

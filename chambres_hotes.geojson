@@ -1038,7 +1038,7 @@
             },
             "properties": {
                 "nom": "La Maison de Gilbert - Chambres d'Hôtes",
-                "description": "La maison de Gilbert constitue l’étape pour se ressourcer et découvrir les splendides paysages du Cantal et de l’Aubrac.",
+                "description": "Offrez-vous une parenthèse de charme à La Maison de Gilbert, au cœur du Cantal et de l'Aubrac. Chambres confortables, petits-déjeuners gourmands, piscine chauffée et jacuzzi vous attendent pour un séjour placé sous le signe de la détente et de la convivia",
                 "adresse": "Lieu dit La Valette 15110 Chaudes-Aigues",
                 "telephone": "06 60 07 27 51",
                 "email": "rocherbeat@gmail.com",
@@ -1722,7 +1722,7 @@
             },
             "properties": {
                 "nom": "La Grange",
-                "description": "Dans le magnifique village médiéval de Salers, nous vous accueillons à \"La Grange\", dans nos 5 chambres d'hôtes cosy. Profitez du calme et de la vue imprenable sur les Monts du Cantal dans notre jardin de 2 hectares à 7mn à pied du centre historique.",
+                "description": "Dans une ambiance familiale, La Grange propose 5 chambres d’hôtes confortables à Salers, dans le Cantal, chacune équipée d’une salle d’eau privative avec WC. La maison est posée au calme sur une propriété de 2 hectares, à environ 200 mètres des remparts..",
                 "adresse": "1 lieu dit les Prés de Nards 15140 Salers",
                 "telephone": "06 70 19 21 38",
                 "email": "info@lagrangesalers.fr",
@@ -2393,6 +2393,25 @@
                 "email": "chateaudelongevergne@gmail.com",
                 "site_web": "https://longevergne.fr/",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/53/89/27482421.jpg"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    3.177445,
+                    44.8794
+                ]
+            },
+            "properties": {
+                "nom": "Les chambres du Saladou - Chambres d'Hôtes",
+                "description": "Au bout du Cantal, aux portes de la Lozère, entre Aubrac et Margeride, notre ancienne ferme en pierre vous accueille à Val d'Arcomie, le village aux 7 clochers. Calme, nature et grand ciel bleu garantis !",
+                "adresse": "6-Le Saladou de Saint-Just 15320 Val d'Arcomie",
+                "telephone": "04 71 73 70 77",
+                "email": "leschambresdusaladou@gmail.com",
+                "site_web": "http://www.leschambresdusaladou.fr",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/85/104/43870293.jpg"
             }
         },
         {
