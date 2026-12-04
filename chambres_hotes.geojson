@@ -434,7 +434,7 @@
                 "adresse": "282 route d'Auzaric, Le Fraisse 15270 Lanobre",
                 "telephone": "06 40 25 34 59",
                 "email": "artense.hotes@gmail.com",
-                "site_web": "",
+                "site_web": "http://wwww.artensehotes.fr",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/164/219/43441060.jpg"
             }
         },
@@ -506,12 +506,12 @@
             },
             "properties": {
                 "nom": "La Maison de Jeanne",
-                "description": "Convivialité, détente, bien-être sont les mots qui conviennent pour « La Maison de Jeanne ». Au coeur du village, Chrystelle et Hugues vous accueillent dans une grande maison datant du début du XXe siècle baignée par la lumière.",
+                "description": "Convivialité, détente, bien-être et expériences sont les mots qui conviennent pour La Maison de Jeanne. Au coeur du village, Chrystelle et Hugues vous accueillent dans une grande maison du début  XXe siècle baignée par la lumière et la douceur de vivre.",
                 "adresse": "19 rue des Balcons 15800 Thiézac",
                 "telephone": "04 71 47 04 82",
                 "email": "maisonchautard@orange.fr",
                 "site_web": "https://maisondejeanne.net",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/195/224/38658243.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/189/145/43880893.jpg"
             }
         },
         {
@@ -2520,7 +2520,7 @@
             },
             "properties": {
                 "nom": "Au Relais de Poste",
-                "description": "4 chambres toute équipés : \r\n\r\nLit double 160x200\r\nLit simple 90x190\r\nTélévisions 80cm\r\nClimatisée\r\nAccès internet gratuit par wifi\r\nToilettes séparés\r\nGrandes salle de bain avec douche à l'italienne\r\nParking privée et sur vidéo surveillance",
+                "description": "5 chambres toute équipés : \r\n\r\nLit double 160x200\r\nLit simple 90x190\r\nTélévisions 80cm\r\nClimatisée\r\nAccès internet gratuit par wifi\r\nToilettes séparés\r\nGrandes salle de bain avec douche à l'italienne\r\nParking privée et sur vidéo surveillance",
                 "adresse": "1 rue de la xaintrie, le relais de poste 15700 Ally",
                 "telephone": "06 79 56 65 62",
                 "email": "lerelaisdeposte15@gmail.com",

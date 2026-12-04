@@ -506,12 +506,12 @@
             },
             "properties": {
                 "nom": "Les Chalets du camping de Béringer",
-                "description": "Dans le Nord Cantal, situés à 1 km du bourg, 3 chalets d'une capacité de 5 personnes, entièrement équipés vous attendent pour un séjour de détente, de stages sportifs, de découverte, pour des vacances, des réunions familiales ou entre amis.",
+                "description": "Dans le Nord Cantal, situés à 1 km du bourg, 2 chalets d'une capacité de 5 personnes, entièrement équipés vous attendent pour un séjour de détente, de découverte, pour une halte ou des vacances. Très bien situés pour les randonneurs.",
                 "adresse": "Montruc 15350 Champagnac",
                 "telephone": "04 71 69 61 55",
                 "email": "contact@champagnac.fr",
-                "site_web": "http://www.champagnac.fr",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/204/227/30598092.jpg"
+                "site_web": "",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/178/227/30598066.jpg"
             }
         },
         {
@@ -791,12 +791,12 @@
             },
             "properties": {
                 "nom": "Camping du Val de Cère",
-                "description": "Le Camping du Val de Cère vous donne les clés d’un séjour en famille, avec des équipements de loisirs pour petits et grands (piscine, terrain de tennis…) sur un terrain plat et ombragé de 2,5 ha en bord de rivière et à proximité de toute les commodités. ",
+                "description": "Le Camping du Val de Cère vous donne les clés d’un séjour en famille, avec des équipements de loisirs pour petits et grands (piscine, terrain de tennis…) sur un terrain plat et ombragé de 2,5 ha en bord de rivière et à proximité de toute les commodités.",
                 "adresse": "Camping du Val de Cère, 2 route de cansel 15800 Polminhac",
                 "telephone": "04 71 62 53 42",
                 "email": "contact@campingduvaldecere.fr",
-                "site_web": "http://www.camping-polminhac.fr",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/62/139/35294014.jpeg"
+                "site_web": "http://www.campingduvaldecere.fr",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/5/107/43870981.jpeg"
             }
         },
         {

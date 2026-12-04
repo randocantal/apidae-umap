@@ -353,13 +353,13 @@
                 ]
             },
             "properties": {
-                "nom": "Les Maisons de Montagne - Chez Marie",
+                "nom": "Les Maisons de Montagne Chez Marie",
                 "description": "Découvrez un petit coin de paradis : \"Chez Marie \" un lieu immergé dans la nature avec authenticité, confort et modernité.  Une véritable invitation au bonheur et à la rêverie… Une offre complète avec des chambres, des suites apparts et des lofts.",
-                "adresse": "Le bourg 15800 Pailherols",
-                "telephone": "04 71 47 57 01",
+                "adresse": "Le bourg, 14 Chemin de la Beauté 15800 Pailherols",
+                "telephone": "04 71 47 58 58",
                 "email": "contact@hotel-chezmarie.com",
                 "site_web": "https://www.hotel-chezmarie.com/",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/218/162/28287706.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/115/111/43872115.jpg"
             }
         },
         {
@@ -1032,6 +1032,25 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    2.988828,
+                    45.094677
+                ]
+            },
+            "properties": {
+                "nom": "Auberge des Fontilles",
+                "description": "Maison de caractère, ancien corps de ferme restauré avec meubles\r\nauthentiques.",
+                "adresse": "41 Charreire de la Font 15170 Coltines",
+                "telephone": "07 69 78 19 90",
+                "email": "contact@auberge-les-fontilles.fr",
+                "site_web": "https://auberge-les-fontilles.fr",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/163/130/43877027.jpeg"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     2.83685,
                     44.921412
                 ]
@@ -1537,7 +1556,7 @@
                 "telephone": "04 71 23 41 46",
                 "email": "info@beau-site-hotel.com",
                 "site_web": "http://www.beau-site-hotel.com",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/106/12/15141994.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/202/194/43893450.jpg"
             }
         },
         {
