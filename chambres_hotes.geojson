@@ -2558,12 +2558,12 @@
             },
             "properties": {
                 "nom": "Chambres et tables d'hôtes Besson",
-                "description": "A Lieutadès en Aubrac, 3 chambres et table d’hôtes dans une maison de 1662. Charme authentique.",
-                "adresse": "Le Bourg 15110 Lieutadès",
+                "description": "Trois chambres et tables d’hôtes dans une maison de 1662 au charme authentique.\r\nDans le Parc Naturel Régional de l'Aubrac, à 930 mètres d'altitude.",
+                "adresse": "2 Route de Chaudes-Aigues, Le bourg 15110 Lieutadès",
                 "telephone": "06 78 04 13 22",
                 "email": "florian.besson@orange.fr",
                 "site_web": "",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/183/125/41582007.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/16/48/43921424.jpg"
             }
         },
         {
@@ -2583,6 +2583,25 @@
                 "email": "contact@lamontagnedejeux.com",
                 "site_web": "https://lamontagnedejeux.com/",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/15/6/43451919.png"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.785152,
+                    45.278772
+                ]
+            },
+            "properties": {
+                "nom": "Manoir de la Maillonchère",
+                "description": "Le Manoir de La Maillonchère et ses quatre chambres d'hôtes de charme, avec salles de douche et toilettes privées, vous transportent dans l'ambiance d'une demeure séculaire de la fin du XIXe siècle, riche de ses éléments architecturaux préservés.",
+                "adresse": "1 Le Lessard 15190 Saint-Bonnet-de-Condat",
+                "telephone": "07 88 23 74 12",
+                "email": "la.bastin@laposte.net",
+                "site_web": "",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/68/67/43926340.jpeg"
             }
         },
         {
@@ -2676,7 +2695,7 @@
                 "adresse": "La Rodde 15120 Lacapelle-del-Fraisse",
                 "telephone": "04 71 48 64 20",
                 "email": "",
-                "site_web": "https://www.gites-de-france.com/fr/auvergne-rhone-alpes/cantal/9002-15g9002#owner",
+                "site_web": "https://www.chateau-de-la-rodde.fr/",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/47/53/43595055.jpg"
             }
         },
