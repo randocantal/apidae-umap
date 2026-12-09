@@ -950,6 +950,25 @@
                 "site_web": "",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/119/93/42294647.jpg"
             }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.649599,
+                    45.145774
+                ]
+            },
+            "properties": {
+                "nom": "L'Impradine",
+                "description": "Gîte de grande capacité pouvant accueillir jusqu'à 15 personnes, entièrement rénové, avec cantou équipé d'un poêle à bois, salle à manger de 100 m² et vue exceptionnelle sur les Monts du Cantal.",
+                "adresse": "Le Tahoul 15380 Le Falgoux",
+                "telephone": "06 37 65 49 21",
+                "email": "limpradine@gmail.com",
+                "site_web": "https://limpradine.com/",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/195/4/15795395.jpeg"
+            }
         }
     ]
 }

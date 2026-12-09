@@ -1672,6 +1672,25 @@
                 "site_web": "",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/24/152/42178584.jpg"
             }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.957071,
+                    44.888932
+                ]
+            },
+            "properties": {
+                "nom": "Les chalets de Rocheglaise",
+                "description": "Les chalets de Rocheglaise vous permettent de profiter pleinement de la beauté sauvage de la vallée de la Truyère en toute saison. Dans un camping de 70 hectares, en pleine nature, ces chalets vous offrent la promesse de vacances calmes et ressourçantes.",
+                "adresse": "la Taillade 15260 Neuvéglise-sur-Truyère",
+                "telephone": "06 74 44 09 15",
+                "email": "",
+                "site_web": "",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/221/111/39612381.jpg"
+            }
         }
     ]
 }
