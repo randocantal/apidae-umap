@@ -12,6 +12,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Le Pré des Bains",
+                "name": "Camping municipal Le Pré des Bains",
                 "description": "Au cœur de l’Auvergne, le camping de Laroquebrou est en bordure de rivière, la Cère, dans un environnement calme et verdoyant.",
                 "adresse": ", 1 route de Saint-Étienne 15150 Laroquebrou",
                 "telephone": "04 71 46 02 84",
@@ -31,6 +32,7 @@
             },
             "properties": {
                 "nom": "Camping Moulin de Chaules",
+                "name": "Camping Moulin de Chaules",
                 "description": "Camping situé aux portes de 3 départements plein d'attraits, le Cantal, le Lot et l'Aveyron.",
                 "adresse": ", Chaules 15600 Saint-Constant-Fournoulès",
                 "telephone": "04 71 49 11 02",
@@ -50,6 +52,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle Les Érables",
+                "name": "Aire naturelle Les Érables",
                 "description": "Aire naturelle, ombragée et calme. Accès gratuit à la baignade communale surveillée par un maître-nageur sauveteur.",
                 "adresse": ", Le Puech 15340 Calvinet",
                 "telephone": "04 71 49 94 32",
@@ -69,6 +72,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Le Vert",
+                "name": "Camping municipal Le Vert",
                 "description": "Le Camping municipal Le Vert,  labellisé « Camping de Mon Village » accueille le visiteur au cœur de la Châtaigneraie Cantalienne, au sein d'une nature préservée propice à la détente dans un cadre verdoyant.",
                 "adresse": ", Avenue du Stade 15600 Maurs",
                 "telephone": "04 71 49 00 32",
@@ -88,6 +92,7 @@
             },
             "properties": {
                 "nom": "Camping municipal La Grangeotte",
+                "name": "Camping municipal La Grangeotte",
                 "description": "Montsalvy, Petite Cité de Caractère® vous accueille dans son camping avec piscine gratuite pour les campeurs.",
                 "adresse": ", 2 chemin du Stade 15120 Montsalvy",
                 "telephone": "04 71 49 20 10",
@@ -107,6 +112,7 @@
             },
             "properties": {
                 "nom": "Camping Coursavy",
+                "name": "Camping Coursavy",
                 "description": "Le camping de Coursavy se trouve à l'extrême sud de l'Auvergne, au bord de la rivière Lot.",
                 "adresse": ", Coursavy 15340 Cassaniouze",
                 "telephone": "04 71 49 97 70",
@@ -126,6 +132,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Le Moulègre",
+                "name": "Camping municipal Le Moulègre",
                 "description": "Camping situé dans le joli village de Boisset, à proximité du ruisseau le Moulègre.",
                 "adresse": ", Trémats 15600 Boisset",
                 "telephone": "04 71 62 20 97",
@@ -145,6 +152,7 @@
             },
             "properties": {
                 "nom": "Camping municipal L'Étang aux Hirondelles",
+                "name": "Camping municipal L'Étang aux Hirondelles",
                 "description": "Situé en lisière du village, vous bénéficierez d'une situation privilégiée pour découvrir toutes les richesses patrimoniales du village médiéval de Marcolès  classé Petite Cité de Caractère et Plus Beau Village de France.",
                 "adresse": "Rue du Stade, La Parro 15220 Marcolès",
                 "telephone": "04 71 46 98 98",
@@ -164,6 +172,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Les Parrines",
+                "name": "Camping municipal Les Parrines",
                 "description": "Le site champêtre du camping de Saint-Mamet-la-Salvetat vous séduira pour des séjours paisibles au grand air.",
                 "adresse": "Rue du Camping, Les Parrines 15220 Saint-Mamet-la-Salvetat",
                 "telephone": "04 71 64 75 21",
@@ -183,6 +192,7 @@
             },
             "properties": {
                 "nom": "Camping de la Ferme de Viescamp",
+                "name": "Camping de la Ferme de Viescamp",
                 "description": "Camping à la Ferme *** de 18 emplacements avec sanitaires privés. Toujours l'ambiance du petit camping à la ferme mais avec du confort !!!",
                 "adresse": "15 avenue des Tilleuls 15290 Le Rouget-Pers",
                 "telephone": "06 20 57 88 19",
@@ -202,6 +212,7 @@
             },
             "properties": {
                 "nom": "Camping Les Rives du Lac",
+                "name": "Camping Les Rives du Lac",
                 "description": "Au bord du lac de Saint-Étienne-Cantalès, dans un écrin de verdure, le Camping Les Rives du Lac Cantalès*** vous accueille dans une ambiance familiale et conviviale, pour des vacances entre nature, baignade et détente au cœur du Cantal.",
                 "adresse": ", Plage d'Espinet 15150 Saint-Gérons",
                 "telephone": "06 25 34 62 89",
@@ -221,6 +232,7 @@
             },
             "properties": {
                 "nom": "Domaine La Plage du Garoustel",
+                "name": "Domaine La Plage du Garoustel",
                 "description": "À la limite du Cantal et du Lot, le Domaine La Plage du Garoustel est idéalement situé à proximité du barrage de Saint-Étienne-Cantalès, dont la mise en eau a créé l’un des plus beaux lacs artificiels de France.",
                 "adresse": ", 1 Route de Rénac-Plage 15150 Saint-Gérons",
                 "telephone": "06 21 63 06 86",
@@ -240,6 +252,7 @@
             },
             "properties": {
                 "nom": "Camping / Gîtes Le Sédour",
+                "name": "Camping / Gîtes Le Sédour",
                 "description": "Camping Le Sedour à Riom-ès-Montagnes : espace tente, aire de service et accueil van et camping car. Situé dans un cadre paisible, ombragé en bord de rivière et à 300m du centre ville, le camping vous assure un séjour agréable.",
                 "adresse": "Route de Condat 15400 Riom-ès-Montagnes",
                 "telephone": "09 67 78 05 71",
@@ -259,6 +272,7 @@
             },
             "properties": {
                 "nom": "Camping Les Monts du Cantal",
+                "name": "Camping Les Monts du Cantal",
                 "description": "Ce petit havre de paix situé en bordure de rivière avec un joli panorama montagne vous accueille dans un cadre paisible et verdoyant, aux portes du Puy Mary et des Monts du Cantal.",
                 "adresse": "7 Route de chabraire 15400 Le Claux",
                 "telephone": "07 66 37 59 72",
@@ -278,6 +292,7 @@
             },
             "properties": {
                 "nom": "Camping Municipal La Biaugue",
+                "name": "Camping Municipal La Biaugue",
                 "description": "Camping semi-ombragé avec vue sur la vallée de Cheylade, au départ de nombreuses randonnées pédestre.",
                 "adresse": "15400 Cheylade",
                 "telephone": "04 71 78 90 67",
@@ -297,6 +312,7 @@
             },
             "properties": {
                 "nom": "Camping OnlyCamp Le Pioulat",
+                "name": "Camping OnlyCamp Le Pioulat",
                 "description": "Charmant camping au bord du plan d'eau de Trizac !",
                 "adresse": "15400 Trizac",
                 "telephone": "07 67 24 28 24",
@@ -316,6 +332,7 @@
             },
             "properties": {
                 "nom": "Camping Municipal d'Apchon",
+                "name": "Camping Municipal d'Apchon",
                 "description": "Camping municipal au pied de l'ancien château, situé près de la route touristique du Puy Mary.",
                 "adresse": "14 rue du Coudert 15400 Apchon",
                 "telephone": "04 71 78 03 98",
@@ -335,6 +352,7 @@
             },
             "properties": {
                 "nom": "Camping Le Moulin du Teinturier",
+                "name": "Camping Le Moulin du Teinturier",
                 "description": "88 emplacements sur 5,5 ha - Terrain familial, calme, emplacements spacieux et délimités - Borne camping-cars - emplacements caravanes - Bâtiments sanitaires - possibilité emplacements avec branchement électrique.",
                 "adresse": "9 rue de Montjoly 15140 Saint-Martin-Valmeroux",
                 "telephone": "04 71 69 49 92",
@@ -354,6 +372,7 @@
             },
             "properties": {
                 "nom": "Camping la Pierre Plate",
+                "name": "Camping la Pierre Plate",
                 "description": "Camping de 30 emplacements sur terrain ombragé à proximité du bourg",
                 "adresse": "Le Bourg 15140 Fontanges",
                 "telephone": "04 71 40 71 49",
@@ -373,6 +392,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle le Chambon",
+                "name": "Aire naturelle le Chambon",
                 "description": "Aire naturelle de camping située en bord de rivière, en fond de vallée. Calme, espace environnement paysages montagneux.",
                 "adresse": "8, Route du Col de Neronne 15380 Le Falgoux",
                 "telephone": "04 71 69 51 28",
@@ -392,6 +412,7 @@
             },
             "properties": {
                 "nom": "Camping Pont du Rouffet",
+                "name": "Camping Pont du Rouffet",
                 "description": "Petit camping convivial sans animation, qui se trouve au milieu de la nature et au bord d'un grand lac dans le Cantal.\r\nIdéal pour les amoureux de la randonnée, la baignade, le vélo, le canoë, la pêche, la tranquillité.",
                 "adresse": "10 route du Pont du Rouffet 15140 Saint-Martin-Cantalès",
                 "telephone": "04 71 69 42 76",
@@ -411,6 +432,7 @@
             },
             "properties": {
                 "nom": "Domaine du Lissart de Miège",
+                "name": "Domaine du Lissart de Miège",
                 "description": "Situé à 939 mètres d'altitude sur la commune du Fau nichée au coeur même d'une des plus belles vallées du Cantal, le Camping Lissart de Miège vous accueille dans le Parc Régional des Volcans d'Auvergne, au coeur du Grand Site du Puy Mary.",
                 "adresse": "Lissart de Miege, Camping Lissart de Miège 15140 Le Fau",
                 "telephone": "06 78 34 38 55",
@@ -430,6 +452,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle les Fraux",
+                "name": "Aire naturelle les Fraux",
                 "description": "Situé à 820 m d'altitude, à mi-chemin entre Mauriac et Salers, l'aire naturelle «Les Fraux» propose 25 emplacements.",
                 "adresse": "Rue des Marronniers 15380 Anglards-de-Salers",
                 "telephone": "04 71 40 00 02",
@@ -449,6 +472,7 @@
             },
             "properties": {
                 "nom": "Camping le Mouriol",
+                "name": "Camping le Mouriol",
                 "description": "Le camping vous accueille sur un terrain familial, de 80 emplacements délimités sur 2ha, ombragé et calme.",
                 "adresse": "7 route du Puy-Mary, Le Mouriol-Bas 15140 Salers",
                 "telephone": "04 71 40 73 09",
@@ -468,6 +492,7 @@
             },
             "properties": {
                 "nom": "L'Echappée Verte",
+                "name": "L'Echappée Verte",
                 "description": "51 emplacements sur 1,7 ha - Terrain ombragé à proximité du bourg et des équipements de loisirs.",
                 "adresse": "4, Allée de Triniac 15700 Pleaux",
                 "telephone": "04 71 40 40 05",
@@ -487,6 +512,7 @@
             },
             "properties": {
                 "nom": "Camping L'Air du Temps",
+                "name": "Camping L'Air du Temps",
                 "description": "Situé au cœur du Parc naturel régional des Volcans d’Auvergne ce camping de charme avec vue panoramique sur le lac de Bort-les-Orgues et les monts du Cantal, est calme et sans animations. Niché en pleine nature, il se distingue par son cadre exceptionnel.",
                 "adresse": "1 La Barrière 15270 Beaulieu",
                 "telephone": "06 08 08 19 22",
@@ -506,6 +532,7 @@
             },
             "properties": {
                 "nom": "Les Chalets du camping de Béringer",
+                "name": "Les Chalets du camping de Béringer",
                 "description": "Dans le Nord Cantal, situés à 1 km du bourg, 2 chalets d'une capacité de 5 personnes, entièrement équipés vous attendent pour un séjour de détente, de découverte, pour une halte ou des vacances. Très bien situés pour les randonneurs.",
                 "adresse": "Montruc 15350 Champagnac",
                 "telephone": "04 71 69 61 55",
@@ -525,6 +552,7 @@
             },
             "properties": {
                 "nom": "Camping de l'Écureuil",
+                "name": "Camping de l'Écureuil",
                 "description": "Au cœur de la nature sauvage et des prairies verdoyantes du haut Cantal, venez découvrir notre camping « nature » et son jardin animalier. Vous y trouverez le calme, la qualité d’accueil et la convivialité.",
                 "adresse": "L'Écureuil 15270 Champs-sur-Tarentaine-Marchal",
                 "telephone": "04 71 78 71 85",
@@ -544,6 +572,7 @@
             },
             "properties": {
                 "nom": "Camping de l'Étang",
+                "name": "Camping de l'Étang",
                 "description": "Camping au cœur de l'Artense dans un site paradisiaque, calme en pleine nature. Le camping se situe sur un terrain de 5 hectares.",
                 "adresse": "1 Mérigot 15270 Champs-sur-Tarentaine-Marchal",
                 "telephone": "06 82 91 65 62",
@@ -563,6 +592,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de La Tarentaine",
+                "name": "Camping municipal de La Tarentaine",
                 "description": "Dans le Parc naturel régional des Volcans d’Auvergne, le camping de la Tarentaine est un havre de paix où de nombreuses activités sont proposées. Endroit idéal pour se reposer mais aussi découvrir, manger, marcher, se baigner, pédaler, flâner, rencontrer…",
                 "adresse": "6 rue du Pont de Lourseyre 15270 Champs-sur-Tarentaine-Marchal",
                 "telephone": "04 71 78 71 25",
@@ -582,6 +612,7 @@
             },
             "properties": {
                 "nom": "Camping Huttopia Lac de la Siauve",
+                "name": "Camping Huttopia Lac de la Siauve",
                 "description": "Situé au cœur de l'Auvergne, le camping Huttopia Lac de la Siauve offre un cadre naturel paisible avec une vue panoramique sur le lac de Bort-les-Orgues. Les vastes espaces et la piscine chauffée vous attendent après de belles randonnées dans la région.",
                 "adresse": "Rue du camping 15270 Lanobre",
                 "telephone": "04 71 40 31 85",
@@ -601,6 +632,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de Bellevue",
+                "name": "Camping municipal de Bellevue",
                 "description": "Emplacements délimités sur un terrain plat et ombragé, à proximité d'équipements de loisirs : piscine, tennis, terrain de pétanque, jeux pour enfants.",
                 "adresse": "Complexe sportif de Bellevue 15240 Saignes",
                 "telephone": "04 71 40 62 80",
@@ -620,6 +652,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Les Pagues",
+                "name": "Camping municipal Les Pagues",
                 "description": "Venez découvrir le charme de la campagne et la beauté des gorges de la Dordogne. Passionnés de nature, des emplacements traditionnels ou des locations de mobil-homes vous y attendent.",
                 "adresse": "17 rue du mentier, Les Pagues Nord 15350 Saint-Pierre",
                 "telephone": "04 71 69 62 14",
@@ -639,6 +672,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Les Bruyères",
+                "name": "Camping municipal Les Bruyères",
                 "description": "Situé au cœur d'un site naturel de 5ha, à proximité des lacs de Lastioulles et de La Crégut. Emplacements non délimités avec ou sans ombrage, branchements électriques, lave et sèche-linge collectifs, jeux pour enfants, ping-pong, calme et détente assurée.",
                 "adresse": "1 Pacher Daval 15270 Trémouille",
                 "telephone": "04 71 78 77 44",
@@ -658,6 +692,7 @@
             },
             "properties": {
                 "nom": "Camping Ferme de séjour",
+                "name": "Camping Ferme de séjour",
                 "description": "Venez découvrir notre camping familial sur un terrain aménagé et délimité. Des vacances en pleine nature, au vert, en profitant de la piscine et des jeux pour les enfants.",
                 "adresse": "4  Verchalles soutro 15240 Vebret",
                 "telephone": "04 71 40 21 58",
@@ -677,6 +712,7 @@
             },
             "properties": {
                 "nom": "Camping la Bédisse",
+                "name": "Camping la Bédisse",
                 "description": "En famille, posez vos valises en tente, tipi ou chalet au bord de la rivière qui traverse le camping de la Bédisse à Thiézac, et profitez pleinement de l’accueil familial et chaleureux que vous réservent Audrey et Aymeri.",
                 "adresse": "La Bédisse 15800 Thiézac",
                 "telephone": "04 71 47 00 41",
@@ -696,6 +732,7 @@
             },
             "properties": {
                 "nom": "Camping des Blats",
+                "name": "Camping des Blats",
                 "description": "Fabrice, Angélique et leurs 3 enfants seront ravis de vous accueillir dans leur camping qui longe la rivière Cère, à 7 kms du Lioran ; camping familial et convivial, respectueux de la nature, idéal pour se ressourcer au calme.",
                 "adresse": "Route de la Gare 15800 Saint-Jacques-des-Blats",
                 "telephone": "04 71 47 06 00",
@@ -715,6 +752,7 @@
             },
             "properties": {
                 "nom": "La Sapinière",
+                "name": "La Sapinière",
                 "description": "Bloc sanitaire, espace jeux, salle.",
                 "adresse": "Le Bourg 15130 Cros-de-Ronesque",
                 "telephone": "",
@@ -734,6 +772,7 @@
             },
             "properties": {
                 "nom": "Camping Vic Nature**",
+                "name": "Camping Vic Nature**",
                 "description": "Venez vous ressourcer dans ce magnifique parc arboré en bordure de rivière à proximité des Monts du Cantal. Lieu idéal pour des vacances à l'état pur! Entre amis, en famille ou en couple vous goûterez aux plaisirs de la montagne.",
                 "adresse": "15 allée des Tilleuls 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 51 75",
@@ -753,6 +792,7 @@
             },
             "properties": {
                 "nom": "Le Clou",
+                "name": "Le Clou",
                 "description": "Situé sur le GR400 à 6 KM du village de Thiezac, le CLOU vous propose un petit camping avec une vue magnifique sur les monts du Cantal et la vallée de la Cère.",
                 "adresse": "510 route Armandie, le clou 15800 Thiézac",
                 "telephone": "04 71 47 01 45",
@@ -772,6 +812,7 @@
             },
             "properties": {
                 "nom": "La Pommeraie",
+                "name": "La Pommeraie",
                 "description": "Déposez vos valises à la Pommeraie et vous passerez un séjour magique en toute simplicité. Pour des vacances riches en découvertes et  en activités, la Pommeraie sera votre destination idéale.",
                 "adresse": "La Pommeraie 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 54 18",
@@ -791,6 +832,7 @@
             },
             "properties": {
                 "nom": "Camping du Val de Cère",
+                "name": "Camping du Val de Cère",
                 "description": "Le Camping du Val de Cère vous donne les clés d’un séjour en famille, avec des équipements de loisirs pour petits et grands (piscine, terrain de tennis…) sur un terrain plat et ombragé de 2,5 ha en bord de rivière et à proximité de toute les commodités.",
                 "adresse": "Camping du Val de Cère, 2 route de cansel 15800 Polminhac",
                 "telephone": "04 71 62 53 42",
@@ -810,6 +852,7 @@
             },
             "properties": {
                 "nom": "La Sapinière- Aire de Camping Car",
+                "name": "La Sapinière- Aire de Camping Car",
                 "description": "Aire de services et de stationnement. Stationnement gratuit, jetons en vente au tarif de 2 € à l'épicerie Coccinelle - Lauzet (pour le plein d'eau ou 1h d'électricité)",
                 "adresse": "La Sapinière 15800 Thiézac",
                 "telephone": "04 71 47 01 21",
@@ -829,6 +872,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de la Sianne",
+                "name": "Camping municipal de la Sianne",
                 "description": "Camping municipal situé dans la vallée de la Sianne, au bord de la rivière avec un terrain semi-ombragé comprenant 28 emplacements nus (dont 18 emplacements pour caravanes et camping-cars) et 3 chalets.",
                 "adresse": "Le bourg 15500 Auriac-l'Église",
                 "telephone": "04 71 73 91 28",
@@ -848,6 +892,7 @@
             },
             "properties": {
                 "nom": "Le Petit Bois camping",
+                "name": "Le Petit Bois camping",
                 "description": "A 6 km de l'A 75, sortie 30, emplacements de camping et locations à 500 m du centre-village de Ruynes en Margeride avec vue imprenable sur les Monts du Cantal et la Margeride.\r\n68 emplacements et 28 chalets ou cabanes.",
                 "adresse": "3, rue Gustave Eiffel - Léon Boyer 15320 Ruynes-en-Margeride",
                 "telephone": "04 71 23 93 86",
@@ -867,6 +912,7 @@
             },
             "properties": {
                 "nom": "Camping de mon Village - Camping** Car Park Les Orgues",
+                "name": "Camping de mon Village - Camping** Car Park Les Orgues",
                 "description": "Un camping idéalement situé à quelques pas du centre historique tout en étant au calme. A proximité des commerces (5 mn à pied)  et du Centre aqualudique intercommunal. Un camp de base idéal pour découvrir Saint-Flour et le Cantal.",
                 "adresse": "17, avenue du Dr Mallet 15100 Saint-Flour",
                 "telephone": "01 83 64 69 21",
@@ -886,6 +932,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de Laurie",
+                "name": "Camping municipal de Laurie",
                 "description": "A la croisée des départements du Cantal, du Puy de Dôme et de la Haute-Loire, dans un cadre de verdure préservée, le camping municipal de Laurie offre un cadre presque sauvage.",
                 "adresse": "La Prade 15500 Laurie",
                 "telephone": "06 21 60 03 84",
@@ -905,6 +952,7 @@
             },
             "properties": {
                 "nom": "Camping de Saint-Just - Only Camp",
+                "name": "Camping de Saint-Just - Only Camp",
                 "description": "Dans son écrin de verdure, le camping de part et d'autre de son petit ruisseau, assure calme et repos dans le village tout en granite de Saint-Just.\r\n48 emplacements avec 6 mobil-homes et 5 chalets (chalets hors camping). Piscine en haute saison.",
                 "adresse": "1 rue des Pradelles , Le Bourg de Saint-Just 15320 Val d'Arcomie",
                 "telephone": "04 71 73 70 11",
@@ -924,6 +972,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de Saint-Martin-sous-Vigouroux",
+                "name": "Camping municipal de Saint-Martin-sous-Vigouroux",
                 "description": "Camping au bord du ruisseau du Brezons dans la Vallée de Brezons, une des plus belles vallées glaciaires en auge d'Europe.",
                 "adresse": "Le bourg 15230 Saint-Martin-sous-Vigouroux",
                 "telephone": "04 71 23 33 16",
@@ -943,6 +992,7 @@
             },
             "properties": {
                 "nom": "Camping municipal de Faverolles",
+                "name": "Camping municipal de Faverolles",
                 "description": "Petit camping dans le charmant village de Faverolles, à 5 minutes du lac de Garabit-Grandval. Dans le village : restaurant / bar, épicerie avec dépôt de pain. \r\n4 emplacements - 4 douches – 4 WC. \r\n5 emplacements à louer sur herbe - douche - WC.",
                 "adresse": "Camping de Faverolles 15320 Val d'Arcomie",
                 "telephone": "04 71 73 70 11",
@@ -962,6 +1012,7 @@
             },
             "properties": {
                 "nom": "Ferme Le Ruisselet",
+                "name": "Ferme Le Ruisselet",
                 "description": "Aux portes de Saint-Flour, à 10 mn de l’A75, le Ruisselet est une ferme vouée à l’accueil depuis 1976.",
                 "adresse": "Mazérat - 23, Rue de Ribater 15100 Roffiac",
                 "telephone": "04 71 60 11 33",
@@ -981,6 +1032,7 @@
             },
             "properties": {
                 "nom": "Camping \"mon village de Massiac\"",
+                "name": "Camping \"mon village de Massiac\"",
                 "description": "Près de l’autoroute A75 à Massiac, labellisé Village étape, situé entre les Monts du Cantal et le Massif du Cézallier. Camping calme et ombragé au bord de la rivière Alagnon idéal pour les pêcheurs. Aire d'accueil pour camping-cars (49 places).",
                 "adresse": "Avenue de Courcelles 15500 Massiac",
                 "telephone": "01 83 64 69 21",
@@ -1000,6 +1052,7 @@
             },
             "properties": {
                 "nom": "Camping du Couffour",
+                "name": "Camping du Couffour",
                 "description": "Situé à 2 km de Chaudes-Aigues (direction Rodez) sur le site privilégié du Château du Couffour, un camping pour les campeurs, simple et nature.",
                 "adresse": "Le Couffour, Le Couffour 15110 Chaudes-Aigues",
                 "telephone": "04 71 23 57 08",
@@ -1019,6 +1072,7 @@
             },
             "properties": {
                 "nom": "Domaine de l'Ours*** - En Aubrac",
+                "name": "Domaine de l'Ours*** - En Aubrac",
                 "description": "A 23 km de Chaudes-Aigues. Dans un cadre verdoyant, le camping de Saint-\r\nUrcize essaime une succession de terrasses naturelles face au village.",
                 "adresse": "Les Ourtals 15110 Saint-Urcize",
                 "telephone": "04 71 20 27 99",
@@ -1038,6 +1092,7 @@
             },
             "properties": {
                 "nom": "Camping les Prés Verts",
+                "name": "Camping les Prés Verts",
                 "description": "14 emplacements. Camping situé à 13 km de Chaudes-Aigues.",
                 "adresse": "23 route du Barrage 15110 Fridefont",
                 "telephone": "06 77 24 22 29",
@@ -1057,6 +1112,7 @@
             },
             "properties": {
                 "nom": "Flower Camping Le Belvédère",
+                "name": "Flower Camping Le Belvédère",
                 "description": "Camping location chalets, mobil-homes et tentes, au cœur de la nature, avec vue panoramique sur les Gorges de la Truyère et son lac.",
                 "adresse": "4 route des vacances - Lanau 15260 Neuvéglise-sur-Truyère",
                 "telephone": "04 71 23 50 50",
@@ -1076,6 +1132,7 @@
             },
             "properties": {
                 "nom": "Camping à la ferme Le Perruchet",
+                "name": "Camping à la ferme Le Perruchet",
                 "description": "Situé au coeur du pays des volcans d'Auvergne, c'est à une altitude d'environ 900 mètres que le Camping à la ferme du Perruchet vous accueille dans la Vallée de la Jordanne.",
                 "adresse": "Le Perruchet 15590 Mandailles-Saint-Julien",
                 "telephone": "04 71 47 90 18",
@@ -1095,6 +1152,7 @@
             },
             "properties": {
                 "nom": "Camping du Moulin",
+                "name": "Camping du Moulin",
                 "description": "Pour un agréable séjour en famille, le camping du Moulin vous accueille au cœur de la Vallée de l’Authre, vallée des poètes.",
                 "adresse": "Impasse du Moulin 15250 Jussac",
                 "telephone": "04 71 46 69 85",
@@ -1114,6 +1172,7 @@
             },
             "properties": {
                 "nom": "Camping du Puy Mary",
+                "name": "Camping du Puy Mary",
                 "description": "Venez camper au pied du Puy Mary au cœur du Massif Cantalien et le Parc Naturel Régional des Volcans d'Auvergne.",
                 "adresse": "54 Route du Puy Mary 15590 Mandailles-Saint-Julien",
                 "telephone": "06 70 98 66 48",
@@ -1133,6 +1192,7 @@
             },
             "properties": {
                 "nom": "Camping de la Cère",
+                "name": "Camping de la Cère",
                 "description": "A proximité immédiate d'Aurillac.",
                 "adresse": "22 rue Félix Ramond 15130 Arpajon-sur-Cère",
                 "telephone": "06 86 39 85 75",
@@ -1152,6 +1212,7 @@
             },
             "properties": {
                 "nom": "Camping de l'Ombrade",
+                "name": "Camping de l'Ombrade",
                 "description": "Au cœur d’un écrin de verdure très arboré à 10 minutes à pied du centre historique, le camping de l’Ombrade vous propose calme et détente au cœur de la ville.",
                 "adresse": "Rue du Gué Bouliaga 15000 Aurillac",
                 "telephone": "07 88 85 28 50",
@@ -1171,6 +1232,7 @@
             },
             "properties": {
                 "nom": "Camping la Presqu'île du Puech des Ouilhes",
+                "name": "Camping la Presqu'île du Puech des Ouilhes",
                 "description": "Camping situé sur une presqu'île, surplombant le lac du Barrage de Saint-Etienne Cantalès, sous une pinède de pins sylvestres et de différentes essences d'arbres ; lieu idéal pour la pêche et la baignade.",
                 "adresse": ", Le Puech des Ouilhes 15150 Lacapelle-Viescamp",
                 "telephone": "04 71 46 42 38",
@@ -1190,6 +1252,7 @@
             },
             "properties": {
                 "nom": "Camping des Milans",
+                "name": "Camping des Milans",
                 "description": "Le camping des Milans ouvert toute l’année est situé à Saint-Cirgues de Jordanne au cœur des montagnes du Cantal et à proximité des Gorges de la Jordanne.",
                 "adresse": ", Puech Verny 15590 Saint-Cirgues-de-Jordanne",
                 "telephone": "04 71 47 90 72",
@@ -1209,6 +1272,7 @@
             },
             "properties": {
                 "nom": "Camping le Vallagnon",
+                "name": "Camping le Vallagnon",
                 "description": "La camping est situé à 980M dans un site agréable, dans la vallée de l'Alagnon.\r\nVaste et semi-ombragé , les commerces de proximités et la piscine municipale le jouxte directement ouverte juillet et aout, nous vous offrons l'entrée.",
                 "adresse": "6 rue du Lac Glory 15300 Laveissière",
                 "telephone": "04 71 20 11 34",
@@ -1228,6 +1292,7 @@
             },
             "properties": {
                 "nom": "Camping de Lavaurs",
+                "name": "Camping de Lavaurs",
                 "description": "Au bord de son étang, découvrez le camping de Lavaurs ombragé et calme de 12 emplacements, 5 mini chalets.",
                 "adresse": "Lavaurs, 2 rue des cerisisers 15200 Jaleyrac",
                 "telephone": "04 71 67 31 13",
@@ -1247,6 +1312,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle",
+                "name": "Aire naturelle",
                 "description": "Aire naturelle de 30 emplacements, situé à l’entrée du charmant village de Moussages à 1 km du bourg. Branchement eau et électricité, bloc sanitaire (douches - wc), emplacements camping-car. Commerces de 1ère nécessité à 1 km.",
                 "adresse": "3 lieu-dit Les Pradoux 15380 Moussages",
                 "telephone": "04 71 40 07 68",
@@ -1266,6 +1332,7 @@
             },
             "properties": {
                 "nom": "Espace de tourisme du Val Saint ****",
+                "name": "Espace de tourisme du Val Saint ****",
                 "description": "L’espace de tourisme Val Saint-Jean bénéficie d’une situation privilégiée à 1 km du centre-ville et offre un cadre exceptionnel de verdure en parfaite harmonie avec la nature et vue sur le lac.",
                 "adresse": "Val Saint-Jean 15200 Mauriac",
                 "telephone": "04 71 67 31 13",
@@ -1285,6 +1352,7 @@
             },
             "properties": {
                 "nom": "Camping municipal du Tir",
+                "name": "Camping municipal du Tir",
                 "description": "Camping ombragé en bordure de ruisseau, à 200 mètres du centre du village, au départ d'un vaste réseau d'itinéraires de randonnées balisées.",
                 "adresse": "Rue des Moulins 15300 Albepierre-Bredons",
                 "telephone": "04 71 20 02 80",
@@ -1304,6 +1372,7 @@
             },
             "properties": {
                 "nom": "Camping à la ferme - Les Trois Pierres",
+                "name": "Camping à la ferme - Les Trois Pierres",
                 "description": "Camping calme et ombragé situé dans le petit village d'Albepierre. \r\nPossibilité de location de mobil homes. Appentis couvert avec barbecue.\r\nCamping-cars n'excédant pas 8 m de long autorisés, pas d'aire de vidange.",
                 "adresse": "Le bourg 15300 Albepierre-Bredons",
                 "telephone": "04 71 20 12 23",
@@ -1323,6 +1392,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle de camping de Chalinargues",
+                "name": "Aire naturelle de camping de Chalinargues",
                 "description": "Aire naturelle de camping dans le petit bourg de Chalinargues.\r\n Forêt de la Pinatelle et espace Naturel sensible du Lac du Pêcher à proximité.",
                 "adresse": "Route de Ste- Anastasie, Chalinargues 15170 Neussargues-Moissac",
                 "telephone": "",
@@ -1342,6 +1412,7 @@
             },
             "properties": {
                 "nom": "Camping municipal La Prade",
+                "name": "Camping municipal La Prade",
                 "description": "Niché dans un coin de verdure, bordé par une paisible rivière, le camping de la Prade propose des emplacements ombragés, des chalets 4 pers, des mobil-homes à la location à la semaine ou au week-end  et 2 pignes 1 ou 2 personnes. Ouvert toute l'année.",
                 "adresse": "19, route de Murat 15170 Neussargues-Moissac",
                 "telephone": "06 88 27 20 72",
@@ -1361,6 +1432,7 @@
             },
             "properties": {
                 "nom": "Camping Stalapos",
+                "name": "Camping Stalapos",
                 "description": "Au Camping de Murat, profitez d’un cadre naturel et paisible au cœur du Cantal. Les Camping-cars sont les bienvenus toute l’année et d'avril à octobre, tentes, caravanes et autres campeurs sont également accueillis pour une escapade au grand air.",
                 "adresse": "Stalapos 15300 Murat",
                 "telephone": "06 81 02 48 57",
@@ -1380,6 +1452,7 @@
             },
             "properties": {
                 "nom": "Camping La Borie Basse",
+                "name": "Camping La Borie Basse",
                 "description": "Camping calme et ombragé, en bordure de rivière, à proximité de toutes commodités et activités de pleine nature.",
                 "adresse": ", 16 Caillogues 15190 Condat",
                 "telephone": "04 71 68 15 90",
@@ -1399,6 +1472,7 @@
             },
             "properties": {
                 "nom": "Camping municipal Les Gentianes",
+                "name": "Camping municipal Les Gentianes",
                 "description": "Un coin de nature calme et ombragé, lieu idéal pour un séjour randonnée ou en famille .  87 emplacements sont à votre disposition, 3 mobil homes, 1 gîte de 4 pers + 1 gîte d'étape 12 pers. Commerces à proximité.\r\nGîte d'étape ouvert à l'année.",
                 "adresse": "Pont Valat 15160 Allanche",
                 "telephone": "04 71 20 45 87",
@@ -1418,6 +1492,7 @@
             },
             "properties": {
                 "nom": "Camping du Viaduc",
+                "name": "Camping du Viaduc",
                 "description": "Camping au bord du lac de Saint-Étienne-Cantalès.\r\nGRAND REPAS CONVIVIAL AU CAMPING SAMEDI 9 MAI à 19h30.",
                 "adresse": "12 rue du Viaduc, Le Ribeyrès 15290 Le Rouget-Pers",
                 "telephone": "04 71 64 70 08",
@@ -1437,6 +1512,7 @@
             },
             "properties": {
                 "nom": "Camping naturiste La Taillade",
+                "name": "Camping naturiste La Taillade",
                 "description": "Camping naturiste au coeur des Gorges de la Truyère, dans une exploitation\r\nbiologique de 300 hectares.",
                 "adresse": "La Taillade 15260 Neuvéglise-sur-Truyère",
                 "telephone": "06 74 44 09 15",
@@ -1456,6 +1532,7 @@
             },
             "properties": {
                 "nom": "Camping des 3 rivières",
+                "name": "Camping des 3 rivières",
                 "description": "Une aire naturelle sans emplacement délimité. Un havre de paix pour tous ceux qui recherche le calme, le dépaysement et le repos. Un chalet commun pour les sanitaires et des bornes électriques sont à disposition ainsi qu'un mobil-home pour 6 personnes.",
                 "adresse": "Vendes 15240 Bassignac",
                 "telephone": "06 40 73 31 35",
@@ -1475,6 +1552,7 @@
             },
             "properties": {
                 "nom": "Camping Sérendipité ***",
+                "name": "Camping Sérendipité ***",
                 "description": "Camping éco-responsable, dog-friendly, calme et à taille humaine, pour vous ressourcer avec une sublime vue sur la vallée.\r\n34 emplacements de camping et 12 locatifs dont 9 cabanes, 1 grand chalet  et 2 Pods insolites.",
                 "adresse": "4 impasse Fontbielle 15260 Neuvéglise-sur-Truyère",
                 "telephone": "04 71 73 91 77",
@@ -1494,6 +1572,7 @@
             },
             "properties": {
                 "nom": "Les Sommets Tranquilles",
+                "name": "Les Sommets Tranquilles",
                 "description": "Niché sur le plateau du Cézallier, avec vue panoramique sur la vallée de l'Alagnon, les sommets tranquilles vous accueille dans un espace naturel préservé. Deux chalets, une petite maison en location.",
                 "adresse": "Vazeille 15170 Peyrusse",
                 "telephone": "06 50 71 23 36",
@@ -1513,6 +1592,7 @@
             },
             "properties": {
                 "nom": "Camping municipal les Vigeaires",
+                "name": "Camping municipal les Vigeaires",
                 "description": "Le Camping de mon Village de Ferrières-Saint-Mary (15) dispose de 66 emplacements électrifiés et des services : vidange, eau, wifi. Des sanitaires sont ouverts du 27/05 au 30/09. L'aire est ouverte toute l'année, 24h/24.",
                 "adresse": "Lieu-dit Pradet, RN 122 15170 Ferrières-Saint-Mary",
                 "telephone": "04 71 20 61 88",
@@ -1532,6 +1612,7 @@
             },
             "properties": {
                 "nom": "Camping La Santoire",
+                "name": "Camping La Santoire",
                 "description": "Le camping de la Santoire, classé 3 étoiles, se situe dans le village de Saint-Bonnet-de-Condat et est ouvert toute l'année. Le site comporte 22 emplacements de camping ( environ 80m² / emplacement), une cabane, quatre chalets et deux mobil-homes.",
                 "adresse": "19 rue des Rochers 15190 Saint-Bonnet-de-Condat",
                 "telephone": "04 71 68 88 71",
@@ -1551,6 +1632,7 @@
             },
             "properties": {
                 "nom": "Camping chez de Vergne",
+                "name": "Camping chez de Vergne",
                 "description": "Accueil d’une vingtaine de campeurs, dont 2 emplacements pour vans aménagés (chassis max.5m20).",
                 "adresse": "6 chez de Vergne 15190 Chanterelle",
                 "telephone": "06 86 81 09 23",
@@ -1570,6 +1652,7 @@
             },
             "properties": {
                 "nom": "Camping au Moulin de Gaspard",
+                "name": "Camping au Moulin de Gaspard",
                 "description": "Verger aménagé pour proposer quatre emplacements plats et ombragés pour poser une tente (inaccessibles en voiture), deux emplacements véhicules aménagés et une yourte. Petit bloc sanitaire composé d’une douche, d’un lavabo et d’une toilette sèche.",
                 "adresse": "3 Route du Vieux Four- Gaspard 15300 La Chapelle-d'Alagnon",
                 "telephone": "06 45 65 67 39",
@@ -1589,6 +1672,7 @@
             },
             "properties": {
                 "nom": "Parc résidentiel du Domaine du Lac",
+                "name": "Parc résidentiel du Domaine du Lac",
                 "description": "Situé au bord du lac de Saint-Étienne-Cantalès, le Parc résidentiel du Domaine du Lac vous propose des mobile homes et des chalets en location sur de grands emplacements (300 m²) avec un accès direct au lac.",
                 "adresse": ", 7 route de la Presqu'île 15150 Saint-Gérons",
                 "telephone": "04 71 62 27 98",
@@ -1608,6 +1692,7 @@
             },
             "properties": {
                 "nom": "Camping LA FEINA",
+                "name": "Camping LA FEINA",
                 "description": "Le camping de l’association La Feina s'étend sur plus d'un hectare d’aire naturelle et peut accueillir une vingtaine de personnes sous tentes ou habitats légers. Il est situé à 950m d’altitude.",
                 "adresse": ", Le Puy Basset 15140 Fontanges",
                 "telephone": "09 72 25 75 34",
@@ -1627,6 +1712,7 @@
             },
             "properties": {
                 "nom": "Camping Roche-Murat - CAMPING CAR PARK",
+                "name": "Camping Roche-Murat - CAMPING CAR PARK",
                 "description": "Aire de services camping-car et location de chalets. Situé à 1,5 km de la ville basse de Saint-Flour et à 3 km du centre historique, dans un site agréable et arboré avec vue imprenable sur la cité médiévale de Saint-Flour . Pas d'emplacement nu.",
                 "adresse": "Saint-Flour Ville basse, RN9 15100 Saint-Flour",
                 "telephone": "01 83 64 69 21",
@@ -1646,6 +1732,7 @@
             },
             "properties": {
                 "nom": "Aire naturelle de l'auberge de la Sapinière",
+                "name": "Aire naturelle de l'auberge de la Sapinière",
                 "description": "Aire naturelle, camping-cars bienvenus, accès sanitaires, jeux pour enfants",
                 "adresse": "Le bourg 15130 Cros-de-Ronesque",
                 "telephone": "06 09 97 82 33",
@@ -1665,6 +1752,7 @@
             },
             "properties": {
                 "nom": "Camping à la Ferme - Ferme des Gardes",
+                "name": "Camping à la Ferme - Ferme des Gardes",
                 "description": "Camping à la ferme :Gaec des gardes, chez Alexandra,JP et Flo. Sur place  : charcuterie, viande bœuf et porc, œufs. Tous les produits viennent de la ferme qui est qualifiée HVE (Haute Valeur Environnementale).",
                 "adresse": "Nuits 15170 Chalinargues",
                 "telephone": "06 72 60 55 12",
@@ -1684,6 +1772,7 @@
             },
             "properties": {
                 "nom": "Les chalets de Rocheglaise",
+                "name": "Les chalets de Rocheglaise",
                 "description": "Les chalets de Rocheglaise vous permettent de profiter pleinement de la beauté sauvage de la vallée de la Truyère en toute saison. Dans un camping de 70 hectares, en pleine nature, ces chalets vous offrent la promesse de vacances calmes et ressourçantes.",
                 "adresse": "la Taillade 15260 Neuvéglise-sur-Truyère",
                 "telephone": "06 74 44 09 15",

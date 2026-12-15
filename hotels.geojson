@@ -12,6 +12,7 @@
             },
             "properties": {
                 "nom": "Gîte Hôtel Restaurant CRUZEL",
+                "name": "Gîte Hôtel Restaurant CRUZEL",
                 "description": "Nouveautés au Complexe Hôtelier Gîte Hôtel Restaurant Cruzel !",
                 "adresse": ", 20 avenue d'Aurillac 15600 Saint-Étienne-de-Maurs",
                 "telephone": "04 71 46 75 04",
@@ -31,6 +32,7 @@
             },
             "properties": {
                 "nom": "Hôtel La Terrasse",
+                "name": "Hôtel La Terrasse",
                 "description": "L'hôtel La Terrasse est situé au cœur du petit village de Vieillevie, en bordure de la rivière Lot, à l'extrême sud du département du Cantal.",
                 "adresse": ", Le Bourg 15120 Vieillevie",
                 "telephone": "04 71 49 94 00",
@@ -50,6 +52,7 @@
             },
             "properties": {
                 "nom": "Auberge le Cheylet",
+                "name": "Auberge le Cheylet",
                 "description": "Petit hôtel familial situé au pied du Puy Mary et disposant d'un restaurant dans l'établissement.",
                 "adresse": "25 rue du Champs de Foire 15400 Apchon",
                 "telephone": "06 61 61 30 56",
@@ -69,6 +72,7 @@
             },
             "properties": {
                 "nom": "Hôtel Le Saint-Georges",
+                "name": "Hôtel Le Saint-Georges",
                 "description": "Hôtel Saint Georges, un équipement moderne dans une bâtisse du 19ème siècle.",
                 "adresse": "5 rue du Capitaine Chevalier 15400 Riom-ès-Montagnes",
                 "telephone": "04 71 78 00 15",
@@ -88,6 +92,7 @@
             },
             "properties": {
                 "nom": "The Originals Hôtel le Lutéa",
+                "name": "The Originals Hôtel le Lutéa",
                 "description": "Hôtel climatisé avec possibilité de restauration pour la clientèle de hôtel. Vous nous trouverez dans le Parc Naturel des Volcans d'Auvergne dans la petite ville de Riom-ès-Montagnes.",
                 "adresse": "Rue du Champ de Foire 15400 Riom-ès-Montagnes",
                 "telephone": "04 71 78 19 43",
@@ -107,6 +112,7 @@
             },
             "properties": {
                 "nom": "Grand Hôtel de la Vallée",
+                "name": "Grand Hôtel de la Vallée",
                 "description": "Situé en plein cœur du Parc Naturel des Volcans d'Auvergne, l'hôtel vous accueille dans un esprit de convivialité et de bonne humeur.",
                 "adresse": "12 route du Puy Mary 15400 Cheylade",
                 "telephone": "04 43 05 13 41",
@@ -126,6 +132,7 @@
             },
             "properties": {
                 "nom": "Auberge des Volcans",
+                "name": "Auberge des Volcans",
                 "description": "Dans l'enceinte d'une auberge, au cœur d'un bourg très calme, 6 chambres : 5 chambres à lit double et 1 chambre familiale max. 2 adultes et 2 enfants. Toutes équipées d'une salle de douche avec wc\r\nSalon pour hôtes - bar/restaurant - terrasse - wifi",
                 "adresse": "1 route des camps 15140 Saint-Chamant",
                 "telephone": "09 83 09 72 05",
@@ -145,6 +152,7 @@
             },
             "properties": {
                 "nom": "Le Bailliage",
+                "name": "Le Bailliage",
                 "description": "Le Bailliage, un hôtel de charme pour découvrir Salers, savourer le terroir et s’accorder une parenthèse de détente.",
                 "adresse": "31 rue Notre-Dame 15140 Salers",
                 "telephone": "04 71 40 71 95",
@@ -164,6 +172,7 @@
             },
             "properties": {
                 "nom": "Les Remparts",
+                "name": "Les Remparts",
                 "description": "Surplombant la vallée de la Maronne, l'établissement fait face au plus vaste volcan d'Europe depuis maintenant 3 générations. Il est doté de 15 chambres spacieuses, une cuisine régionale soignée, un spa, une terrasse panoramique ouverte sur la campagne.",
                 "adresse": "32 avenue de Barrouze 15140 Salers",
                 "telephone": "04 71 40 70 33",
@@ -183,6 +192,7 @@
             },
             "properties": {
                 "nom": "Les Voyageurs",
+                "name": "Les Voyageurs",
                 "description": "11 chambres (certaines avec vue sur le Puy Mary) toutes équipées d'une salle de bain avec WC, TV - LL à disposition - chaise et lit bébé - WIFI - Terrasse panoramique sur le Puy Mary, bar - Restaurant - Accueil individuel et groupe. Situé sur le GR400.",
                 "adresse": "8 rue saint germain 15380 Le Falgoux",
                 "telephone": "04 71 69 51 59",
@@ -202,6 +212,7 @@
             },
             "properties": {
                 "nom": "Auberge de Tournemire",
+                "name": "Auberge de Tournemire",
                 "description": "5 chambres au coeur du joli village de Tournemire classé parmi les plus beaux villages de France. Dont 3 chambres (studios) avec kitchenette.",
                 "adresse": "15 rue Edouard Marty 15310 Tournemire",
                 "telephone": "04 71 47 61 28",
@@ -221,6 +232,7 @@
             },
             "properties": {
                 "nom": "Le Beffroi",
+                "name": "Le Beffroi",
                 "description": "Au coeur de la Cité médiévale de Salers, l'Hôtel Le Beffroi vous accueille dans cadre chaleureux au charme authentique. Accès direct à la Porte du Beffroi et à la Place Tyssandier D'Escous par une rue piétonne.",
                 "adresse": "17 rue du Beffroi 15140 Salers",
                 "telephone": "04 71 40 70 11",
@@ -240,6 +252,7 @@
             },
             "properties": {
                 "nom": "La Source du Mont",
+                "name": "La Source du Mont",
                 "description": "15 chambres toutes équipées SB, WC, TV, téléphone, dont 1 appartement 2 pièces - Maison de caractère entourée d'un grand parc - WIFI - Piscine.",
                 "adresse": "9 rue du Foirail 15140 Saint-Martin-Valmeroux",
                 "telephone": "04 71 69 28 55",
@@ -259,6 +272,7 @@
             },
             "properties": {
                 "nom": "Hôtel Delmas",
+                "name": "Hôtel Delmas",
                 "description": "",
                 "adresse": "200 place de l'église 15270 Lanobre",
                 "telephone": "04 71 40 30 95",
@@ -278,6 +292,7 @@
             },
             "properties": {
                 "nom": "L'Auberge des Montagnes",
+                "name": "L'Auberge des Montagnes",
                 "description": "Les « Maisons de Montagne » : 3 maisons de charme qui allient authenticité, confort et modernité. Laissez vous séduire par la chaleur du bois et la douceur de vivre à « l’Auberge des Montagnes ».\r\nLabellisé Qualité Auvergne",
                 "adresse": "Le bourg 15800 Pailherols",
                 "telephone": "04 71 47 57 01",
@@ -297,6 +312,7 @@
             },
             "properties": {
                 "nom": "Bel Horizon",
+                "name": "Bel Horizon",
                 "description": "Eté comme hiver, pour une étape professionnelle, une escapade ou un long séjour, descendez au Bel Horizon.  Ses chambres confortables s’ouvrent sur la vallée de la Cère et sur les sommets cantaliens.",
                 "adresse": "5 rue Paul Doumer 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 50 06",
@@ -316,6 +332,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Bains",
+                "name": "Hôtel des Bains",
                 "description": "Dans un grand parc de plus de 4000m², l'Hôtel des Bains offre un confort de qualité. Toutes les chambres ont vue sur les montagnes. Plusieurs salons à disposition. Piscine et espace bien être couvert.",
                 "adresse": "15 Avenue de la promenade 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 50 16",
@@ -335,6 +352,7 @@
             },
             "properties": {
                 "nom": "L'Elancèze",
+                "name": "L'Elancèze",
                 "description": "Dans un  paisible village, entre les sites \"Chaos de Casteltinet, Pas des Rocs et  Elancèze\", cet hôtel d'architecture moderne, aux chambres spacieuses et d’un bon rapport qualité prix, offre une pause idéale pour les randonneurs et amoureux de la nature.",
                 "adresse": "30 Grand'Rue 15800 Thiézac",
                 "telephone": "04 71 47 00 22",
@@ -354,6 +372,7 @@
             },
             "properties": {
                 "nom": "Les Maisons de Montagne Chez Marie",
+                "name": "Les Maisons de Montagne Chez Marie",
                 "description": "Découvrez un petit coin de paradis : \"Chez Marie \" un lieu immergé dans la nature avec authenticité, confort et modernité.  Une véritable invitation au bonheur et à la rêverie… Une offre complète avec des chambres, des suites apparts et des lofts.",
                 "adresse": "Le bourg, 14 Chemin de la Beauté 15800 Pailherols",
                 "telephone": "04 71 47 58 58",
@@ -373,6 +392,7 @@
             },
             "properties": {
                 "nom": "Appart'Hôtel Le Griou",
+                "name": "Appart'Hôtel Le Griou",
                 "description": "Notre établissement « Appart'Hôtel Le Griou » est situé à 1000 m d'altitude dans le charmant village de Saint Jacques des Blats, au pied des volcans de notre cher Cantal et à deux pas de la station de ski du Lioran.",
                 "adresse": "14 avenue Adrien Ruelle 15800 Saint-Jacques-des-Blats",
                 "telephone": "04 71 47 06 25",
@@ -392,6 +412,7 @@
             },
             "properties": {
                 "nom": "Le Beauséjour",
+                "name": "Le Beauséjour",
                 "description": "Un excellent niveau de confort, des chambres spacieuses, un personnel avenant et efficace, l’Hôtel Beauséjour vous donnera envie de prolonger votre séjour ! C’est l’occasion rêvée pour profiter d’un instant de repos.",
                 "adresse": "4 avenue André Mercier 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 50 27",
@@ -411,6 +432,7 @@
             },
             "properties": {
                 "nom": "Family Hôtel",
+                "name": "Family Hôtel",
                 "description": "Eté, Hiver, Le Logis Family-Hôtel vous accueille en famille, en groupe avec des séjours hôtel demi-pension/pension complète ou locatif en cottages. A votre disposition, 2 piscines chauffées :  intérieure et extérieure, jacuzzi, parc : tennis, boulodrome.",
                 "adresse": "19 Avenue Emile Duclaux 15800 Vic-sur-Cère",
                 "telephone": "04 71 47 50 49",
@@ -430,6 +452,7 @@
             },
             "properties": {
                 "nom": "L'Auberge de la Sapinière",
+                "name": "L'Auberge de la Sapinière",
                 "description": "L’auberge de la Sapinière propose ses 3 chambres rénovées, charmantes et calmes, pour des séjours paisibles et gourmands au cœur du village de Cros de Ronesque.",
                 "adresse": "Le bourg 15130 Cros-de-Ronesque",
                 "telephone": "06 09 97 82 33",
@@ -449,6 +472,7 @@
             },
             "properties": {
                 "nom": "L'Escoundillou",
+                "name": "L'Escoundillou",
                 "description": "Niché au coeur du Parc Naturel Régional des Volcans d'Auvergne, sur le chemin de St Jacques de Compostelle, à 5 min du Lioran, plus grand domaine skiable du Massif Central, au pied des célèbres \"Plomb du Cantal et \"Puy Griou\".",
                 "adresse": "29-31 Route de la Gare 15800 Saint-Jacques-des-Blats",
                 "telephone": "04 71 47 06 42",
@@ -468,6 +492,7 @@
             },
             "properties": {
                 "nom": "Les Chazes",
+                "name": "Les Chazes",
                 "description": "L'hôtel des Chazes vous propose des chambres ou duplex tout confort avec vue sur le Plomb du Cantal.",
                 "adresse": "Les Chazes, chemin de la Chazette 15800 Saint-Jacques-des-Blats",
                 "telephone": "04 71 47 05 68",
@@ -487,6 +512,7 @@
             },
             "properties": {
                 "nom": "Le Castel du Cantal",
+                "name": "Le Castel du Cantal",
                 "description": "Idéalement situé sur la N122, à 25 km d'Aurillac, la capitale du Cantal et 12 km du Lioran, la station de ski  du plus grand volcan d'Europe , le Castel du Cantal, entièrement rénové en 2024,  vous accueille  24h/24  dans des chambres au confort moderne.",
                 "adresse": "Grand'Rue 15800 Thiézac",
                 "telephone": "07 57 94 40 60",
@@ -506,6 +532,7 @@
             },
             "properties": {
                 "nom": "Auberge de Raulhac",
+                "name": "Auberge de Raulhac",
                 "description": "Depuis 2010, Annick et François vous accueillent avec simplicité et convivialité dans leur auberge.",
                 "adresse": "Le bourg 15800 Raulhac",
                 "telephone": "04 71 47 00 59",
@@ -525,6 +552,7 @@
             },
             "properties": {
                 "nom": "Hôtel Ibis",
+                "name": "Hôtel Ibis",
                 "description": "Confort, moderne, ambiance chaleureuse, séjour sans stress au cœur du Cantal !",
                 "adresse": "9 allée Georges Pompidou 15000 Aurillac",
                 "telephone": "04 71 64 15 11",
@@ -544,6 +572,7 @@
             },
             "properties": {
                 "nom": "La Thomasse",
+                "name": "La Thomasse",
                 "description": "A 15 minutes du centre historique d’Aurillac, dans un quartier résidentiel empreint de quiétude, l’hôtel La Thomasse dévoile ses atouts.",
                 "adresse": "26  rue du Docteur Louis Mallet 15000 Aurillac",
                 "telephone": "04 71 48 26 47",
@@ -563,6 +592,7 @@
             },
             "properties": {
                 "nom": "Le Lac des Graves",
+                "name": "Le Lac des Graves",
                 "description": "L’Hôtel le Lac des Graves*** se situe au cœur d’un parc de 40 ha. dans la vallée de la Jordanne à 15 minutes d’Aurillac, à 25 mn du Puy Mary et à 1h de Salers.",
                 "adresse": "Jaulhac 15590 Lascelle",
                 "telephone": "04 71 47 94 06",
@@ -582,6 +612,7 @@
             },
             "properties": {
                 "nom": "Hôtel B&B Aurillac - Le Lioran",
+                "name": "Hôtel B&B Aurillac - Le Lioran",
                 "description": "Anciennement Hôtel Auréna, et situé à la sortie d'Aurillac sur la route de la station du Lioran, cette ancienne fabrique de parapluie donne à l'hôtel B&B Aurillac-Le Lioran sa structure atypique.",
                 "adresse": "41  avenue Georges Pompidou 15000 Aurillac",
                 "telephone": "04 71 62 09 01",
@@ -601,6 +632,7 @@
             },
             "properties": {
                 "nom": "Hôtel Le Relax",
+                "name": "Hôtel Le Relax",
                 "description": "Hôtel familial situé en périphérie de la ville d'Aurillac dans la zone commerciale de la Ponétie, à proximité des grandes enseignes (accessibles à pied).",
                 "adresse": "113 avenue du Général Leclerc 15000 Aurillac",
                 "telephone": "04 71 63 60 00",
@@ -620,6 +652,7 @@
             },
             "properties": {
                 "nom": "Château de Salles",
+                "name": "Château de Salles",
                 "description": "Château de Salles – Nuitée d’exception au cœur du Cantal!\r\nÀ 10 minutes d’Aurillac, le Château de Salles vous ouvre les portes de ses chambres et suites de charme, nichées dans un domaine du XVe siècle entouré d’un parc de 8 hectares.",
                 "adresse": "Route du Château de Salles 15130 Vézac",
                 "telephone": "04 71 46 96 05",
@@ -639,6 +672,7 @@
             },
             "properties": {
                 "nom": "Aux Genêts d'Or",
+                "name": "Aux Genêts d'Or",
                 "description": "Dernier hôtel en haut de la vallée de la Jordanne, avant le célèbre grand site du Puy Mary.",
                 "adresse": "Le Bourg 15590 Mandailles-Saint-Julien",
                 "telephone": "04 71 47 96 45",
@@ -658,6 +692,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Carmes",
+                "name": "Hôtel des Carmes",
                 "description": "En plein centre-ville d’Aurillac, l’Hôtel des Carmes dépoussière les codes du savoir recevoir.",
                 "adresse": "20 rue des Carmes 15000 Aurillac",
                 "telephone": "04 71 48 01 69",
@@ -677,6 +712,7 @@
             },
             "properties": {
                 "nom": "Le Campanile",
+                "name": "Le Campanile",
                 "description": "Votre hôtel-restaurant Campanile*** vous accueille dans son cadre reposant et ouvert sur la nature.",
                 "adresse": "3  rue Louise Michel, Avenue Georges Pompidou, 15000 Aurillac",
                 "telephone": "04 71 64 64 84",
@@ -696,6 +732,7 @@
             },
             "properties": {
                 "nom": "The Originals Boutique, Grand Hôtel Saint Pierre",
+                "name": "The Originals Boutique, Grand Hôtel Saint Pierre",
                 "description": "En plein centre-ville d’Aurillac, au pied des monts du Cantal, le Grand Hôtel Saint-Pierre vous accueille tout au long de l’année pour vous offrir une expérience unique dans une atmosphère chaleureuse.",
                 "adresse": "16 cours Monthyon 15000 Aurillac",
                 "telephone": "04 71 48 00 24",
@@ -715,6 +752,7 @@
             },
             "properties": {
                 "nom": "L'Enclos du Puy Mary",
+                "name": "L'Enclos du Puy Mary",
                 "description": "Situé au coeur du Grand Site du Puy Mary, Sylvie et Michel vous accueillent à l'Enclos dans un cadre authentique.",
                 "adresse": "6 route des volcans, Le  Bourg 15590 Mandailles-Saint-Julien",
                 "telephone": "06 76 69 21 65",
@@ -734,6 +772,7 @@
             },
             "properties": {
                 "nom": "Les Tilleuls",
+                "name": "Les Tilleuls",
                 "description": "Laurent Fritsch dirige avec son épouse Mylène, cet hôtel familial de 14 chambres, décorées avec goût, agréables, et toutes différentes.",
                 "adresse": "Le  Bourg 15590 Saint-Cirgues-de-Jordanne",
                 "telephone": "04 71 47 92 19",
@@ -753,6 +792,7 @@
             },
             "properties": {
                 "nom": "Le Prado",
+                "name": "Le Prado",
                 "description": "Situé sur la route des sites les plus touristiques du Cantal (Puy Mary, Salers, Tournemire…),",
                 "adresse": "16 avenue de la Prade 15250 Jussac",
                 "telephone": "04 71 46 66 37",
@@ -772,6 +812,7 @@
             },
             "properties": {
                 "nom": "La Bergerie",
+                "name": "La Bergerie",
                 "description": "Dans un village typique du Cantal, Vezels-Roussy (20 km d'Aurillac), Céline et Marcel vous accueillent à la Bergerie** dans un cadre familial et authentique.",
                 "adresse": "Le  Bourg 15130 Vezels-Roussy",
                 "telephone": "04 71 49 42 90",
@@ -791,6 +832,7 @@
             },
             "properties": {
                 "nom": "Le Renaissance",
+                "name": "Le Renaissance",
                 "description": "Situé en plein centre ville, votre hôtel restaurant, rénové en 2021 dispose de chambre doubles, twins et familiales, jusqu’à 5 personnes.",
                 "adresse": "13, Place du Square 15000 Aurillac",
                 "telephone": "04 71 43 16 29",
@@ -810,6 +852,7 @@
             },
             "properties": {
                 "nom": "Grand Hôtel de Bordeaux",
+                "name": "Grand Hôtel de Bordeaux",
                 "description": "Le Grand Hôtel de Bordeaux est riche de son expérience et d’un personnel soucieux de satisfaire chacun de ses hôtes.",
                 "adresse": "2  avenue de la République 15000 Aurillac",
                 "telephone": "04 71 48 01 84",
@@ -829,6 +872,7 @@
             },
             "properties": {
                 "nom": "Square Hôtel",
+                "name": "Square Hôtel",
                 "description": "Hôtel situé en centre-ville, proche tous commerces, banques, cinéma, théâtre, gare, hôpital, taxi.",
                 "adresse": "15 Place du Square 15000 Aurillac",
                 "telephone": "04 71 48 24 72",
@@ -848,6 +892,7 @@
             },
             "properties": {
                 "nom": "Hôtel du Lac",
+                "name": "Hôtel du Lac",
                 "description": "Situé au calme dans un cadre verdoyant et à proximité du Lac Saint Etienne Cantalès.",
                 "adresse": "Le  Bourg 15150 Lacapelle-Viescamp",
                 "telephone": "04 71 46 31 57",
@@ -867,6 +912,7 @@
             },
             "properties": {
                 "nom": "The Originals Hotel Access Aeroport",
+                "name": "The Originals Hotel Access Aeroport",
                 "description": "Profitez d’une paisible halte entourée par la gastronomie, la culture et la nature d’Aurillac et du Cantal. \r\n\"Notre mission est de vous assurer un séjour en toute tranquillité, agrémenté de chaleureux conseils pour visiter la région.\"",
                 "adresse": "141 avenue de Conthe 15000 Aurillac",
                 "telephone": "04 71 63 96 39",
@@ -886,6 +932,7 @@
             },
             "properties": {
                 "nom": "Hôtel-restaurant Les Voyageurs",
+                "name": "Hôtel-restaurant Les Voyageurs",
                 "description": "Hôtel-restaurant au cœur du village de Ferrières Saint-Mary, dans la vallée de l'Alagnon reliant les Monts du Cantal à Massiac.",
                 "adresse": "Le bourg 15170 Ferrières-Saint-Mary",
                 "telephone": "04 71 20 60 24",
@@ -905,6 +952,7 @@
             },
             "properties": {
                 "nom": "Brit Hotel",
+                "name": "Brit Hotel",
                 "description": "Que vous veniez seul ou à deux, en couple ou en famille, le Brit Hotel** à Saint-Flour vous propose des chambres adaptées et confortables, en alliant service soigné de qualité et prix abordables.",
                 "adresse": "Route de Clermont-Ferrand, Rue de la Résistance 15100 Saint-Flour",
                 "telephone": "04 71 60 55 55",
@@ -924,6 +972,7 @@
             },
             "properties": {
                 "nom": "Hôtel du Nord",
+                "name": "Hôtel du Nord",
                 "description": "Hôtel situé en plein cœur du centre historique avec une agréable terrasse en été. Les parties communes, bar et salle de petit-déjeuner sont décorée dans le style art nouveau, pour une ambiance florale et colorée.",
                 "adresse": "18, rue des Lacs 15100 Saint-Flour",
                 "telephone": "04 71 60 28 00",
@@ -943,6 +992,7 @@
             },
             "properties": {
                 "nom": "Hôtel La Colombière",
+                "name": "Hôtel La Colombière",
                 "description": "Hôtel tout confort, accueillant, chambres modernes et confortables, en bordure de l'A75, idéal pour les soirées étapes. Très belle terrasse donnant sur un parc longeant la rivière. Salle de bain privative pour toutes les chambres.",
                 "adresse": "4 route de Clermont-Ferrand 15500 Massiac",
                 "telephone": "04 71 23 18 50",
@@ -962,6 +1012,7 @@
             },
             "properties": {
                 "nom": "Le Panoramic Garabit",
+                "name": "Le Panoramic Garabit",
                 "description": "En cours de classement.\r\nBienvenue à l’hôtel Le Panoramic Garabit, l’adresse incontournable de Garabit pour vivre une expérience entre horizon, nature et patrimoine",
                 "adresse": "2 route du Viaduc - Garabit 15100 Anglards-de-Saint-Flour",
                 "telephone": "04 15 54 24 66",
@@ -980,13 +1031,14 @@
                 ]
             },
             "properties": {
-                "nom": "Hôtel l'Etape",
-                "description": "Situé dans la ville basse de Saint-Flour, le Grand Hôtel l'Etape est un hôtel-restaurant 3 étoiles alliant confort moderne et charme authentique.\r\nIl offre à ses hôtes un cadre chaleureux et élégant, idéal pour un séjour agréable et reposant.",
+                "nom": "Hôtel l'Étape",
+                "name": "Hôtel l'Étape",
+                "description": "Situé dans la ville basse de Saint-Flour, l'Hôtel l’Étape, établissement 3 étoiles, allie élégamment confort moderne et charme authentique, pour vous offrir un séjour chaleureux et reposant au cœur du Cantal.",
                 "adresse": "18 avenue de la République 15100 Saint-Flour",
                 "telephone": "04 71 60 13 03",
                 "email": "info@hotel-etape.com",
                 "site_web": "http://www.hotel-etape.com",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/247/190/11124471.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/82/249/43972946.jpg"
             }
         },
         {
@@ -1000,6 +1052,7 @@
             },
             "properties": {
                 "nom": "Hôtel-Restaurant de la Poste",
+                "name": "Hôtel-Restaurant de la Poste",
                 "description": "Hôtel** - Restaurant, commerce de famille centenaire au sein de la Vallée de Brezons.",
                 "adresse": "7, rue du 19 Mars 1962 15230 Saint-Martin-sous-Vigouroux",
                 "telephone": "04 71 23 33 61",
@@ -1019,6 +1072,7 @@
             },
             "properties": {
                 "nom": "Auberge de l'Allagnonette",
+                "name": "Auberge de l'Allagnonette",
                 "description": "Les gérants vous accueillent dans leur établissent , bâtiment de caractère situé au cœur d'un petit village, proche d'une rivière, avec terrasse agréable. Chambres tout confort pour deux à quatre personnes. Une carte avec des produits locaux et de saison.",
                 "adresse": "Le bourg 15500 Saint-Poncy",
                 "telephone": "04 71 23 12 85",
@@ -1038,6 +1092,7 @@
             },
             "properties": {
                 "nom": "Auberge des Fontilles",
+                "name": "Auberge des Fontilles",
                 "description": "Maison de caractère, ancien corps de ferme restauré avec meubles\r\nauthentiques.",
                 "adresse": "41 Charreire de la Font 15170 Coltines",
                 "telephone": "07 69 78 19 90",
@@ -1057,6 +1112,7 @@
             },
             "properties": {
                 "nom": "Hotel du Midi",
+                "name": "Hotel du Midi",
                 "description": "Hôtel Logis de France avec restaurant gastronomique classé Table gourmande.",
                 "adresse": "5, Avenue Georges Pompidou 15230 Pierrefort",
                 "telephone": "04 71 23 30 20",
@@ -1076,6 +1132,7 @@
             },
             "properties": {
                 "nom": "Hôtel et Spa Le Bout du Monde",
+                "name": "Hôtel et Spa Le Bout du Monde",
                 "description": "L'Hôtel Spa \"Le Bout du Monde\" est situé à 10 mn. de St-Flour dans le Cantal (et à 10 min. de l'A75). Blotti dans une petite vallée près de la rivière à truites \"l'Ander\", on y accède par une petite route bordée d'arbres.",
                 "adresse": "3, Rue du Moulin de Saint-Michel, Le Bout du Monde 15100 Saint-Georges",
                 "telephone": "04 71 60 15 84",
@@ -1095,6 +1152,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Messageries",
+                "name": "Hôtel des Messageries",
                 "description": "Hôtel de charme dans quartier calme près de la gare  - Vue sur Saint-Flour et le plateau verdoyant de la Chaumette.\r\nTraiteur et location de salles.",
                 "adresse": "23, avenue du Général de Gaulle, Hôtel des messageries 15100 Saint-Flour",
                 "telephone": "04 71 60 11 36",
@@ -1114,6 +1172,7 @@
             },
             "properties": {
                 "nom": "Hôtel Cantal Cottages",
+                "name": "Hôtel Cantal Cottages",
                 "description": "L'hôtel Cantal Cottages vous propose une solution d'hébergement pratique pour rayonner dans le Cantal proche de Saint-Flour à la découverte de la Haute Auvergne.",
                 "adresse": "40, Le Crozatier 15100 Saint-Georges",
                 "telephone": "04 71 20 29 25",
@@ -1133,6 +1192,7 @@
             },
             "properties": {
                 "nom": "Hôtel Le Relais des Sites",
+                "name": "Hôtel Le Relais des Sites",
                 "description": "Une étape conviviale dans un petit hôtel sur le circuit des Gorges de la Truyère. Calme et repos agrémentés des meilleures recettes de la cuisine auvergnate. 7 chambres de 2 à 4 pers. Douche et WC dans les chambres - 1 salle restaurant 50 couverts.",
                 "adresse": "Le Bourg - Faverolles 15320 Val d'Arcomie",
                 "telephone": "04 71 23 47 80",
@@ -1152,6 +1212,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Roches",
+                "name": "Hôtel des Roches",
                 "description": "Hôtel situé au coeur de la cité historique de Saint-Flour à proximité des commerces, de la cathédrale St Pierre. Une équipe jeune et dynamique vous accueille dans un cadre chaleureux en plein coeur de la cité médiévale face à la cathédrale.",
                 "adresse": "7-8, Place d'Armes 15100 Saint-Flour",
                 "telephone": "04 71 60 09 70",
@@ -1171,6 +1232,7 @@
             },
             "properties": {
                 "nom": "Hôtel La Méridienne",
+                "name": "Hôtel La Méridienne",
                 "description": "Situé au pied de la Margeride, et non loin du Viaduc de Garabit majestueux\r\nouvrage de Gustave Eiffel, l’hôtel-restaurant de la Méridienne, vous invite à venir profiter du calme de la nature et des plaisirs de la table.",
                 "adresse": ", La Gazelle 15100 Anglards-de-Saint-Flour",
                 "telephone": "04 71 23 40 53",
@@ -1190,6 +1252,7 @@
             },
             "properties": {
                 "nom": "Hôtel du Ban",
+                "name": "Hôtel du Ban",
                 "description": "Intégré au centre thermal, l'hôtel du Ban vous permettra d'être à proximité des soins. Avec ses vastes chambres équipées tout confort, offrez vous un pur moment de détente.",
                 "adresse": "27 avenue du Président Pompidou, BP 21 15110 Chaudes-Aigues",
                 "telephone": "04 71 23 51 06",
@@ -1209,6 +1272,7 @@
             },
             "properties": {
                 "nom": "Relais et Châteaux Serge Vieira",
+                "name": "Relais et Châteaux Serge Vieira",
                 "description": "Situé sur les hauteurs de Chaudes-Aigues dans le Cantal, le Château du Couffour propose un cadre à la fois naturel et contemporain, où les éléments se mêlent harmonieusement au béton et à l’acier Corten.",
                 "adresse": "Le Couffour 15110 Chaudes-Aigues",
                 "telephone": "04 71 20 73 85",
@@ -1228,6 +1292,7 @@
             },
             "properties": {
                 "nom": "Hôtel Beauséjour",
+                "name": "Hôtel Beauséjour",
                 "description": "Situé à quelques pas de l’établissement thermal et au centre du village.",
                 "adresse": "9 avenue Georges Pompidou 15110 Chaudes-Aigues",
                 "telephone": "04 71 23 52 37",
@@ -1247,6 +1312,7 @@
             },
             "properties": {
                 "nom": "Hôtel Le Relais de La Poste",
+                "name": "Hôtel Le Relais de La Poste",
                 "description": "Nous vous réservons un accueil chaleureux dans un cadre rustique et rénové au cœur de la vallée de la Truyère.",
                 "adresse": "Cordesse 15260 Neuvéglise-sur-Truyère",
                 "telephone": "04 71 23 82 32",
@@ -1266,6 +1332,7 @@
             },
             "properties": {
                 "nom": "Le Buron de Font de Cère",
+                "name": "Le Buron de Font de Cère",
                 "description": "Au Col de Font de Cère, auberge rustique avec cheminée, ambiance familiale et chaleureuse.",
                 "adresse": "Col de Font de Cère 15300 Le Lioran",
                 "telephone": "04 71 49 50 03",
@@ -1285,6 +1352,7 @@
             },
             "properties": {
                 "nom": "Hôtel Bellevue",
+                "name": "Hôtel Bellevue",
                 "description": "Au cœur du village de Laveissière, à mi-chemin entre Murat et la station du Lioran, à 5 min des pistes de ski, Anne-Sophie et Gaëtan vous accueillent dans leur gîte-hôtel de montagne face au plan d'eau.",
                 "adresse": "1 rue du 19 mars 1962 15300 Laveissière",
                 "telephone": "04 71 20 01 22",
@@ -1304,6 +1372,7 @@
             },
             "properties": {
                 "nom": "Hôtel - Restaurant Le Rocher du Cerf",
+                "name": "Hôtel - Restaurant Le Rocher du Cerf",
                 "description": "L'hôtel du Rocher du Cerf est idéalement situé en plein cœur de la station du Lioran, au pied du domaine skiable et des chemins pédestres.",
                 "adresse": "4 Route du Rocher du Cerf 15300 Le Lioran",
                 "telephone": "04 71 49 50 14",
@@ -1323,6 +1392,7 @@
             },
             "properties": {
                 "nom": "L'Ecu de France",
+                "name": "L'Ecu de France",
                 "description": "Dans un cadre plein de charme découvrez notre hôtel-restaurant Logis Cosy, établissement de caractère proche du centre ville, salon tout confort, bar avec écran géant, salle de petit déjeuner, 1 salle de restaurant et 1 salle restau-véranda.",
                 "adresse": "6 avenue Charles et Raymonde Périé 15200 Mauriac",
                 "telephone": "04 71 68 00 75",
@@ -1342,6 +1412,7 @@
             },
             "properties": {
                 "nom": "Le Saint-Mary",
+                "name": "Le Saint-Mary",
                 "description": "Charmant hôtel, tranquillité et calme, à quelques pas du cœur historique, du lac Val Saint-Jean et du golf. 7 chambres toutes équipées, salle d'eau, wc, TV, salle de restaurant de 50 couverts (accueil groupe)",
                 "adresse": "27 rue saint Mary 15200 Mauriac",
                 "telephone": "04 71 68 00 79",
@@ -1361,6 +1432,7 @@
             },
             "properties": {
                 "nom": "Auberge de la Tour",
+                "name": "Auberge de la Tour",
                 "description": "Entre volcans d’Auvergne et douceur de la vallée du Lot, la Châtaigneraie offre son doux visage et ses beaux paysages ! Dans cet environnement privilégié, l’Auberge de la Tour au cœur de la Petite Cité de Caractère® de Marcolès, est une étape de charme.",
                 "adresse": "2 place de la Fontaine 15220 Marcolès",
                 "telephone": "04 71 46 99 15",
@@ -1380,6 +1452,7 @@
             },
             "properties": {
                 "nom": "Auberge de l'Aspre",
+                "name": "Auberge de l'Aspre",
                 "description": "L'Auberge de l'Aspre est située dans le charmant village de Fontanges, dans la vallée de l'Aspre, à 5km de Salers et 25km du Puy Mary.",
                 "adresse": "145 route de la chapelle 15140 Fontanges",
                 "telephone": "",
@@ -1399,6 +1472,7 @@
             },
             "properties": {
                 "nom": "Hôtel du Commerce",
+                "name": "Hôtel du Commerce",
                 "description": "Installé dans le Pays de Salers en xaintrie cantalienne, l'Hôtel du Commerce vous propose un établissement moderne situé en plein centre de la petite cité de caractère de Pleaux...",
                 "adresse": "7 rue Raymond Mil 15700 Pleaux",
                 "telephone": "04 71 40 41 11",
@@ -1418,6 +1492,7 @@
             },
             "properties": {
                 "nom": "Hôtel Bar Restaurant  Le Plomb du Cantal",
+                "name": "Hôtel Bar Restaurant  Le Plomb du Cantal",
                 "description": "Hôtel Bar Restaurant de caractère situé dans le joli village de montagne d'Albepierre-Bredons, à 6km de la station de ski familiale de Prat de Bouc, au pied du Plomb du Cantal, sur le parcours du GR400.",
                 "adresse": "9 route du Plomb du Cantal 15300 Albepierre-Bredons",
                 "telephone": "04 71 20 04 02",
@@ -1437,6 +1512,7 @@
             },
             "properties": {
                 "nom": "Hostellerie du Cantal",
+                "name": "Hostellerie du Cantal",
                 "description": "L'Hostellerie du Cantal se situe à Murat séduisante cité médiévale de Haute Auvergne. 20 chambres tout confort à disposition. Salle de réception s'ouvrant sur jardin, espace spa et parking. Hébergement en toute liberté, hôtel sans contact, ouvert 24h/24.",
                 "adresse": "18 avenue du Docteur Mallet 15300 Murat",
                 "telephone": "04 71 23 02 01",
@@ -1456,6 +1532,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Voyageurs - Chez Betty",
+                "name": "Hôtel des Voyageurs - Chez Betty",
                 "description": "L'hôtel-restaurant des Voyageurs \"Chez Betty\" vous accueille dans ses 15 chambres rénovées. Un restaurant est à votre disposition proposant des spécialités régionales, pizzas et plat du jour.",
                 "adresse": "2, rue du commerce 15170 Neussargues-Moissac",
                 "telephone": "04 71 20 52 05",
@@ -1475,6 +1552,7 @@
             },
             "properties": {
                 "nom": "Instants d'Absolu - Ecolodge & spa",
+                "name": "Instants d'Absolu - Ecolodge & spa",
                 "description": "Goûtez au bonheur d'un bain de jouvence à fleur de lac... d'une cuisine de l'instant (menu surprise tel un voyage culinaire chaque jour), de chambres douillettes.",
                 "adresse": "Lac du Pêcher 15300 Chavagnac",
                 "telephone": "04 71 20 83 09",
@@ -1494,6 +1572,7 @@
             },
             "properties": {
                 "nom": "Aux Globe Trotters",
+                "name": "Aux Globe Trotters",
                 "description": "L'hôtel \"Aux Globe-Trotters\" situé au centre de Murat et juste en face de la gare dispose de 20 chambres confortables décorées dans un style campagnard.",
                 "adresse": "22 avenue du Docteur Louis Mallet 15300 Murat",
                 "telephone": "04 71 20 16 88",
@@ -1513,6 +1592,7 @@
             },
             "properties": {
                 "nom": "Le Relais des Remparts",
+                "name": "Le Relais des Remparts",
                 "description": "En plein cœur du Cézallier, entre les vastes pâturages d’été et le massif Cantalien ou culminent le Puy Mary et le Plomb du Cantal, à 20 min de la station du Lioran, au centre d’Allanche, cité de l’estive...",
                 "adresse": "5 avenue René Rollier 15160 Allanche",
                 "telephone": "04 71 20 98 00",
@@ -1532,6 +1612,7 @@
             },
             "properties": {
                 "nom": "Hôtel restaurant \"Chez Remise\"",
+                "name": "Hôtel restaurant \"Chez Remise\"",
                 "description": "Un hôtel de village au coeur de l’Aubrac (à 22 km de Chaudes-Aigues).",
                 "adresse": "8 place de la Frique 15110 Saint-Urcize",
                 "telephone": "04 71 23 20 02",
@@ -1551,6 +1632,7 @@
             },
             "properties": {
                 "nom": "Hôtel Le Beau Site",
+                "name": "Hôtel Le Beau Site",
                 "description": "Une étape ou séjour face au Viaduc de Garabit.\r\nUn hôtel 3 * et un restaurant gastronomique à 10 min de l'A 75. Vue imprenable sur le viaduc de Gustave Eiffel, illuminé en soirée. Label Restaurant Savoureux.\r\nChambres confort, supérieure et suites junior.",
                 "adresse": "23 GARABIT 15320 Val d'Arcomie",
                 "telephone": "04 71 23 41 46",
@@ -1570,6 +1652,7 @@
             },
             "properties": {
                 "nom": "Hôtel restaurant Sodade",
+                "name": "Hôtel restaurant Sodade",
                 "description": "L’Hôtel & Restaurant SODADE est le second établissement des maisons Vieira, récompensé d’un Bib Gourmand par le Guide Michelin.",
                 "adresse": "21 avenue Georges Pompidou 15110 Chaudes-Aigues",
                 "telephone": "04 71 60 10 23",
@@ -1589,6 +1672,7 @@
             },
             "properties": {
                 "nom": "Auberge La Tomette - Hôtel",
+                "name": "Auberge La Tomette - Hôtel",
                 "description": "Vous êtes au coeur de la Châtaigneraie, entre Quercy et monts d'Auvergne, à 25 km au sud d'Aurillac. Nichée à mi-colline dans un cadre de verdure, l'Auberge La Tomette vous accueille à Vitrac, dans le Cantal.",
                 "adresse": ", Le Bourg 15220 Vitrac",
                 "telephone": "04 71 64 70 94",
@@ -1608,6 +1692,7 @@
             },
             "properties": {
                 "nom": "Maxotel",
+                "name": "Maxotel",
                 "description": "Notre hôtel MAXOTEL, situé à Ytrac près d'Aurillac, vous accueille du Lundi au dimanche avec ses 10 chambres toutes équipées de : salle de bain privative, télévision écran plat, accès WIFI gratuit & illimité.",
                 "adresse": "Place d'Espinat 15000 Ytrac",
                 "telephone": "04 71 43 07 72",
@@ -1627,6 +1712,7 @@
             },
             "properties": {
                 "nom": "La Bastide du Cantal",
+                "name": "La Bastide du Cantal",
                 "description": "Sur la route du Puy Mary, dominant le Village de Salers, 25 chambres entièrement rénovées en 2020, dotées d’un confort moderne. Dans ce cadre paradisiaque, au grand calme, une piscine chauffée est à disposition.",
                 "adresse": "9 route du Puy Mary, Le Mouriol-bas 15140 Salers",
                 "telephone": "07 57 94 40 60",
@@ -1646,6 +1732,7 @@
             },
             "properties": {
                 "nom": "Les Portes du Cantal***",
+                "name": "Les Portes du Cantal***",
                 "description": "Situé à 1.5km de l'A75, l'Hôtel LES PORTES DU CANTAL, 36 chambres bien équipées,  offre à Massiac une étape  idéale : ouvert 24h/24, . Accueil téléphonique 24h/24. Piscine en été",
                 "adresse": "26 avenue du Général De Gaulle 15500 Massiac",
                 "telephone": "04 71 23 02 01",
@@ -1665,6 +1752,7 @@
             },
             "properties": {
                 "nom": "Hostellerie de La Bruyère",
+                "name": "Hostellerie de La Bruyère",
                 "description": "A quelques minutes de la rivière Dordogne, cachée au milieu d'un parc de 5 hectares, l'Hostellerie de la Bruyère est une invitation à séjourner dans un lieu où l'atmosphère rime avec zénitude, à l'ombre de séquoias plus que centenaires.",
                 "adresse": "La Bruyère 15200 Chalvignac",
                 "telephone": "04 43 55 42 47",
@@ -1684,6 +1772,7 @@
             },
             "properties": {
                 "nom": "Auberge Le Beaulieu (fermée temporairement)",
+                "name": "Auberge Le Beaulieu (fermée temporairement)",
                 "description": "Auberge située dans le bourg d'un petit village au calme et à proximité de la retenue du barrage de Bort-les-Orgues.",
                 "adresse": "6 rue des Gabariers 15270 Beaulieu",
                 "telephone": "04 71 69 42 79",
@@ -1703,6 +1792,7 @@
             },
             "properties": {
                 "nom": "Hôtel Zadig",
+                "name": "Hôtel Zadig",
                 "description": "Au cœur d’Aurillac, entrez dans un univers contemporain et chaleureux où se mélangent artisanat local et savoir-faire multiples afin de continuer votre voyage au sein même de l’hôtel Zadig.\r\nUn cadre, une ambiance, un service de qualité ... et une âme.",
                 "adresse": "6 rue Beauclair 15000 Aurillac",
                 "telephone": "04 15 32 03 09",
@@ -1722,6 +1812,7 @@
             },
             "properties": {
                 "nom": "Hôtel des Voyageurs",
+                "name": "Hôtel des Voyageurs",
                 "description": "Dans le charmant village du Rouget, découvrez l'hôtel des Voyageurs, un établissement familial animé par une équipe jeune et dynamique.",
                 "adresse": "20 rue du 15 Septembre 1945 15290 Le Rouget-Pers",
                 "telephone": "04 71 46 10 14",
@@ -1741,6 +1832,7 @@
             },
             "properties": {
                 "nom": "La Châtelleraie",
+                "name": "La Châtelleraie",
                 "description": "La Châtelleraie vous ouvre grand les portes de son domaine : son hôtellerie, son restaurant, ses gîtes, ainsi que son parc ombragé et sa piscine extérieure.",
                 "adresse": "Château de la Devèze - 1 La Devèze 15600 Saint-Étienne-de-Maurs",
                 "telephone": "04 71 49 09 09",
@@ -1760,6 +1852,7 @@
             },
             "properties": {
                 "nom": "La Borie d'Hélipse",
+                "name": "La Borie d'Hélipse",
                 "description": "Hôtel de charme au pied du village de Tournemire, dans l'esprit d'une maison de famille.\r\nL'excellence de l'hospitalité cantalienne à travers ses 18 chambres élégantes, son restaurant étoilé et son spa.",
                 "adresse": "5 chemin du Moulin 15310 Tournemire",
                 "telephone": "04 71 47 05 75",
@@ -1779,6 +1872,7 @@
             },
             "properties": {
                 "nom": "Le Bufadou",
+                "name": "Le Bufadou",
                 "description": "Le Bufadou est le premier Camp de Base sportif de moyenne montagne.\r\nAu cœur de la station, au départ des pistes de ski. Nous vous proposons 7 ch de 2 à 6 pers. Réservation directement en ligne.",
                 "adresse": "12 Route du Rocher du Cerf 15300 Le Lioran",
                 "telephone": "04 71 49 55 76",
@@ -1798,6 +1892,7 @@
             },
             "properties": {
                 "nom": "Auberge du Cézallier",
+                "name": "Auberge du Cézallier",
                 "description": "L'auberge est un lieu sincère, chaleureux, joyeux et authentique.",
                 "adresse": "1 place de l'Eglise 15190 Montgreleix",
                 "telephone": "04 43 05 15 23",
@@ -1817,6 +1912,7 @@
             },
             "properties": {
                 "nom": "Le Relais",
+                "name": "Le Relais",
                 "description": "Hébergement de charme dans une demeure de caractère de la fin du XIXème siècle. Chambres confortables avec salle d'eau et toilettes privatives. Salle dédiée aux petits-déjeuners, dans une atmosphère chaleureuse et authentique.",
                 "adresse": "5 place de l église 15240 Saignes",
                 "telephone": "06 09 52 72 34",

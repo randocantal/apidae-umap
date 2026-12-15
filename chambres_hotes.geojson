@@ -12,6 +12,7 @@
             },
             "properties": {
                 "nom": "Auberge La Normandie",
+                "name": "Auberge La Normandie",
                 "description": "Vous pourrez vous détendre et apprécier pleinement les paysages de la Châtaigneraie au sein de cette auberge en plein nature, entourée de pommiers et située à 2 km du bourg de Junhac.",
                 "adresse": ", Cols 15120 Junhac",
                 "telephone": "06 22 94 87 72",
@@ -31,6 +32,7 @@
             },
             "properties": {
                 "nom": "Auberge de Mourjou",
+                "name": "Auberge de Mourjou",
                 "description": "Située à Mourjou, l'Auberge de Mourjou possède une terrasse, un restaurant et un bar.",
                 "adresse": "16 rue du Pélou 15340 Mourjou",
                 "telephone": "04 71 48 25 47",
@@ -50,6 +52,7 @@
             },
             "properties": {
                 "nom": "Ferme de séjour de Martory",
+                "name": "Ferme de séjour de Martory",
                 "description": "Appréciez votre séjour à la ferme bio !",
                 "adresse": ", 7 Martory 15600 Leynhac",
                 "telephone": "04 71 43 61 86",
@@ -69,6 +72,7 @@
             },
             "properties": {
                 "nom": "Auberge des Voyageurs",
+                "name": "Auberge des Voyageurs",
                 "description": "5 chambres d'hôtes situées en Châtaigneraie Cantalienne dans un environnement calme.",
                 "adresse": "12 rue du Lavoir 15340 Cassaniouze",
                 "telephone": "06 78 31 38 21",
@@ -88,6 +92,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Lavialle",
+                "name": "Chambres d'hôtes Lavialle",
                 "description": "Chambre d'hôtes et gîte équestre.",
                 "adresse": ", Lavialle 15400 Le Claux",
                 "telephone": "04 71 78 96 67",
@@ -107,6 +112,7 @@
             },
             "properties": {
                 "nom": "La Ferme d'Elisariane",
+                "name": "La Ferme d'Elisariane",
                 "description": "Située à 1000m d'altitude (bout de route dans la vallée de Cheylade-Puy-Mary) au coeur de la vallée de Cheylade, au pied du Puy Mary classé Grand Site de France.",
                 "adresse": "323 impasse Marie Galvain, Rastoul 15400 Saint-Hippolyte",
                 "telephone": "06 23 50 01 63",
@@ -126,6 +132,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Résidence Hauteclair",
+                "name": "Chambres d'hôtes Résidence Hauteclair",
                 "description": "À l'ombre du château d'Apchon sur la route du Puy-Mary, nous vous proposons un accueil chaleureux et des chambres de tout confort.",
                 "adresse": "10 rue du Bailli 15400 Apchon",
                 "telephone": "04 71 78 20 07",
@@ -145,6 +152,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes L'oustalou",
+                "name": "Chambres d'hôtes L'oustalou",
                 "description": "Maison de style Auvergnat située dans le bourg d'Apchon au coeur du Parc Naturel Régional des Volcans d'Auvergne.",
                 "adresse": "26 Rue du champ de foire 15400 Apchon",
                 "telephone": "06 80 88 26 50",
@@ -164,6 +172,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes du Limon",
+                "name": "Chambres d'hôtes du Limon",
                 "description": "Chambre d'hôte dans cette grande maison de caractère très accueillante au coeur du Haut Cantal au pied du plateau du Limon.",
                 "adresse": ", Pierrebesse 15400 Cheylade",
                 "telephone": "04 71 78 58 13",
@@ -183,6 +192,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes Ferme d'Espinasse",
+                "name": "Chambre d'hôtes Ferme d'Espinasse",
                 "description": "Ferme traditionnelle de style auvergnat située sur les plateaux d'estives du Cantal. Chambre double pour 2 personnes ou famille avec salle d'eau et WC.",
                 "adresse": ", Espinasse 15400 Collandres",
                 "telephone": "04 71 67 98 36",
@@ -202,6 +212,7 @@
             },
             "properties": {
                 "nom": "Ferme de Lamourio",
+                "name": "Ferme de Lamourio",
                 "description": "Au cœur d'une exploitation agricole, élevage race salers, 3 chambres aménagées et spacieuses avec salle d'eau et WC privatifs, situées dans un bâtiment indépendant, face à la maison du propriétaire. Style Auvergnat pierres et poutres apparentes.",
                 "adresse": "13 lamourio 15310 Saint-Cernin",
                 "telephone": "04 71 47 67 37",
@@ -221,6 +232,7 @@
             },
             "properties": {
                 "nom": "Les Sorbiers",
+                "name": "Les Sorbiers",
                 "description": "Les Sorbiers vous accueillent dans une ancienne remise typiquement auvergnate, entièrement rénovée conservant l'architecture locale.",
                 "adresse": "14 -16 rue du petit chemin 15380 Anglards-de-Salers",
                 "telephone": "04 71 40 02 87",
@@ -240,6 +252,7 @@
             },
             "properties": {
                 "nom": "La Chambre de Roche",
+                "name": "La Chambre de Roche",
                 "description": "Chambre d'hôtes située au cœur d'une exploitation agricole à 5km de Salers. A l'écart des routes et des habitations, notre chambre vous offre calme et tranquillité pour 2 à 4 personnes.",
                 "adresse": "Lieu Dit, Roche Bas 15140 Saint-Bonnet-de-Salers",
                 "telephone": "04 71 67 93 83",
@@ -259,6 +272,7 @@
             },
             "properties": {
                 "nom": "Domaine de la Chaux de Revel Chambre d'hôtes",
+                "name": "Domaine de la Chaux de Revel Chambre d'hôtes",
                 "description": "Aux portes de Salers dans un domaine de 7ha ancienne ferme auvergnate entièrement restaurée - Vue panoramique sur la vallée de la Maronne - Piscine chauffée (fin mai à mi septembre) à 29&#176;C. 3 chambres à thème.",
                 "adresse": "La Chaux de Revel 15140 Saint-Martin-Valmeroux",
                 "telephone": "04 71 40 68 10",
@@ -278,6 +292,7 @@
             },
             "properties": {
                 "nom": "Le Monzola",
+                "name": "Le Monzola",
                 "description": "Maison typique dans le bourg à 4km de Salers (850m d'altitude). Chambres d'hôtes avec restaurant sur place.\r\nSalle de lecture, TV, Terrasse, Parking.",
                 "adresse": "Le Bourg 15140 Saint-Bonnet-de-Salers",
                 "telephone": "",
@@ -297,6 +312,7 @@
             },
             "properties": {
                 "nom": "La Fournio",
+                "name": "La Fournio",
                 "description": "Maison typique de Xaintrie entre Dordogne et Monts du Cantal proche de la cité médiévale de Salers.",
                 "adresse": "18, Escladines 15700 Chaussenac",
                 "telephone": "04 71 69 02 68",
@@ -316,6 +332,7 @@
             },
             "properties": {
                 "nom": "Les Sagranières",
+                "name": "Les Sagranières",
                 "description": "Chambres dans maison de caractère au cœur de la cité médiévale proche des commerces et des restaurants. Possibilité organisation de séjour pour groupe avec circuits, itinéraires, restaurants.",
                 "adresse": "44, rue Notre-Dame 15140 Salers",
                 "telephone": "04 71 40 70 50",
@@ -335,6 +352,7 @@
             },
             "properties": {
                 "nom": "La Maison de Chablat",
+                "name": "La Maison de Chablat",
                 "description": "La Maison de Chablat se trouve dans un lieu calme, entouré de nature. Dans le jardin, au bord de la piscine, vous pouvez admirer les Monts du Cantal à l'horizon. Nos 4 chambres ont été décorées dans le thème d'un élément de la nature.",
                 "adresse": "1216, route du gouffre de la monnaie, Chablat 15140 Saint-Martin-Cantalès",
                 "telephone": "04 71 44 60 50",
@@ -354,6 +372,7 @@
             },
             "properties": {
                 "nom": "Guidon & Fourchette",
+                "name": "Guidon & Fourchette",
                 "description": "Faites escale chez « GUIDON & FOURCHETTE ». \r\nDans un corps de ferme de 1776, 2CH (2 lits de 140) et 1 dortoir (6 personnes). Une table d’hôte, un espace pour entretenir vos deux roues.",
                 "adresse": "17 Navaste 15140 Saint-Bonnet-de-Salers",
                 "telephone": "04 71 68 65 79",
@@ -373,6 +392,7 @@
             },
             "properties": {
                 "nom": "Lou Catou",
+                "name": "Lou Catou",
                 "description": "A 10 minutes de la cité médiévale de Salers, Au cœur d'un village calme et verdoyant, 2 chambres d'hôtes confortables, vous accueillent.",
                 "adresse": "136 rue de l'Aspre 15140 Fontanges",
                 "telephone": "04 71 40 38 93",
@@ -392,6 +412,7 @@
             },
             "properties": {
                 "nom": "Auberge du Col de Néronne",
+                "name": "Auberge du Col de Néronne",
                 "description": "Situé entre Salers et Puy Mary, vue panoramique au sein du parc régional des volcans d'Auvergne. 5 chambres dont 4 avec vue sur le Puy Violent",
                 "adresse": "2 col de Néronne 15140 Saint-Paul-de-Salers",
                 "telephone": "04 43 05 18 31",
@@ -411,6 +432,7 @@
             },
             "properties": {
                 "nom": "Chambres et table d'hôtes Croque Lunes",
+                "name": "Chambres et table d'hôtes Croque Lunes",
                 "description": "Croque Lunes est une ancienne ferme que nous avons rénovée en 2016. Elle est située dans un cadre champêtre et ressourçant en bordure d'un hameau calme.",
                 "adresse": "6 chemin du Charlissou, Hameau de Sarran 15270 Champs-sur-Tarentaine-Marchal",
                 "telephone": "06 86 89 24 19",
@@ -430,6 +452,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Artense Hôtes",
+                "name": "Chambres d'hôtes Artense Hôtes",
                 "description": "Entre les monts du Cantal, le massif du Sancy et aux portes du Cézallier, Patrice vous accueille dans ses quatre chambres d’hôtes spacieuses. Les chambres sont situées dans une maison mitoyenne à son habitation, au cœur d’un petit hameau paisible.",
                 "adresse": "282 route d'Auzaric, Le Fraisse 15270 Lanobre",
                 "telephone": "06 40 25 34 59",
@@ -449,6 +472,7 @@
             },
             "properties": {
                 "nom": "Chambres et table d'hôtes Chez Marraine",
+                "name": "Chambres et table d'hôtes Chez Marraine",
                 "description": "Une petite route sinueuse et bucolique vous mènera Chez Marraine. \r\nUne maison auvergnate de caractère (1872) accueille ses hôtes qui aiment la nature. Ici c’est la campagne, vous serez entouré de prés, de vaches avec une vue imprenable.",
                 "adresse": "4 route d'Ardit 15240 Sauvat",
                 "telephone": "06 18 08 60 27",
@@ -468,6 +492,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Champassis",
+                "name": "Chambres d'hôtes Champassis",
                 "description": "Venez profiter d'une chambre dans une maison indépendante dans petit village à 9km du lac de Lastioulles et du barrage de Bort-les-Orgues. Salle à manger commune avec kitchenette équipée, 4 chambres à disposition, pas de table d'hôtes. Wifi sur demande.",
                 "adresse": "2 Champassis 15240 Vebret",
                 "telephone": "04 71 40 23 57",
@@ -487,6 +512,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Le Relais des Capucines",
+                "name": "Chambres d'hôtes Le Relais des Capucines",
                 "description": "Nos chambres sont situées dans une demeure de la fin du XIXème siècle agrémentée d'un parc paysager d'un hectare. Chaque chambre est équipée d'une salle d'eau et de WC privatifs.",
                 "adresse": "78 avenue de la Libération, Largnac 15210 Ydes",
                 "telephone": "06 49 38 46 36",
@@ -506,6 +532,7 @@
             },
             "properties": {
                 "nom": "La Maison de Jeanne",
+                "name": "La Maison de Jeanne",
                 "description": "Convivialité, détente, bien-être et expériences sont les mots qui conviennent pour La Maison de Jeanne. Au coeur du village, Chrystelle et Hugues vous accueillent dans une grande maison du début  XXe siècle baignée par la lumière et la douceur de vivre.",
                 "adresse": "19 rue des Balcons 15800 Thiézac",
                 "telephone": "04 71 47 04 82",
@@ -525,6 +552,7 @@
             },
             "properties": {
                 "nom": "La Petite Escale du Pouget",
+                "name": "La Petite Escale du Pouget",
                 "description": "La petite escale du Pouget  est idéale pour se ressourcer  avec son entrée indépendante qui mène directement aux chambres en passant par un petit salon et la salle du petit déjeuner en usage privatif.",
                 "adresse": "5 Le Pouget 15800 Pailherols",
                 "telephone": "04 71 62 79 10",
@@ -544,6 +572,7 @@
             },
             "properties": {
                 "nom": "La Roussière - Maison d'hôtes",
+                "name": "La Roussière - Maison d'hôtes",
                 "description": "Entre pâturages d'estive, forêts verdoyantes ou coteaux enneigés, La Roussière est une maison d'hôtes unique, aménagée par Brigitte et Christian dans une ancienne ferme de montagne nichée à 1019 m d'altitude, à l'écart de toute voie de passage.",
                 "adresse": "La Roussière, 2 15800 Saint-Clément",
                 "telephone": "04 71 49 67 34",
@@ -563,6 +592,7 @@
             },
             "properties": {
                 "nom": "Château Ol Puech",
+                "name": "Château Ol Puech",
                 "description": "Tombez sous le charme de cette imposante bâtisse centenaire et de son beau parc arboré, à 500m de la gare. à votre disposition 3 chambres confortables en harmonie avec l’esprit de la demeure.",
                 "adresse": "25 Avenue de la Promenade 15800 Vic-sur-Cère",
                 "telephone": "06 61 75 52 85",
@@ -582,6 +612,7 @@
             },
             "properties": {
                 "nom": "Château de Sédaiges",
+                "name": "Château de Sédaiges",
                 "description": "Superbe parc arboré de 6 ha avec ruisseau et étangs à 15 mn en voiture de la ville Préfecture : Aurillac et est au pied du Parc Régional des Volcans",
                 "adresse": "3 Place du Marronier 15250 Marmanhac",
                 "telephone": "04 71 47 30 01",
@@ -601,6 +632,7 @@
             },
             "properties": {
                 "nom": "\"La Pradelle\"",
+                "name": "\"La Pradelle\"",
                 "description": "A 5 min d’Aurillac, sur la route du Puy Mary, Bernard et Mireille vous accueillent dans leur maison de maître du 19ème siècle, entouré d’un enclos arboré. Labellisé \"Accueil Vélo\".",
                 "adresse": "15130 Saint-Simon",
                 "telephone": "04 71 43 62 03",
@@ -620,6 +652,7 @@
             },
             "properties": {
                 "nom": "Une Chambre en Ville",
+                "name": "Une Chambre en Ville",
                 "description": "Nous vous accueillons dans une maison des années 20, proche du centre-ville, à deux pas de la gare et de la salle de spectacle du Prisme.",
                 "adresse": "20 rue François Maynard 15000 Aurillac",
                 "telephone": "04 71 63 79 41",
@@ -639,6 +672,7 @@
             },
             "properties": {
                 "nom": "\"Chez Margaret\"",
+                "name": "\"Chez Margaret\"",
                 "description": "Maison typiquement auvergnate de 1843 restaurée que je partage avec mes chats (personnes allergiques, s'abstenir!) , à proximité du Parc des Volcans, au pied des chemins de randonnées pédestres.\r\nAu cœur de la vallée des poètes, plein sud au calme.",
                 "adresse": "16,rue Marie Curie, Gimel 15250 Marmanhac",
                 "telephone": "04 71 43 76 80",
@@ -658,6 +692,7 @@
             },
             "properties": {
                 "nom": "Chambre d'Hôtes de Lageneste",
+                "name": "Chambre d'Hôtes de Lageneste",
                 "description": "Dans maison auvergnate. Calme, belle vue avec jardin très fleuri, grand potager.",
                 "adresse": "15590 Lascelle",
                 "telephone": "04 71 47 95 19  06 81 11 76 39",
@@ -677,6 +712,7 @@
             },
             "properties": {
                 "nom": "Château de la Moissetie",
+                "name": "Château de la Moissetie",
                 "description": "Venez séjourner dans un Château du XIIIème siècle, à 630 m d'altitude, avec un parc paysagé de 2 hectares à seulement 15 minutes à pied du centre-ville d’Aurillac",
                 "adresse": ", Chemin La Moissetie 15000 Aurillac",
                 "telephone": "06 07 16 24 38",
@@ -696,6 +732,7 @@
             },
             "properties": {
                 "nom": "Ferme de Broize",
+                "name": "Ferme de Broize",
                 "description": "Notre ferme se situe sur la route des Crêtes entre Aurillac et le Puy Mary au coeur des Monts du Cantal. Idéal pour la randonnée pédestre.",
                 "adresse": "15250 Marmanhac",
                 "telephone": "",
@@ -715,6 +752,7 @@
             },
             "properties": {
                 "nom": "L'ERMITAGE",
+                "name": "L'ERMITAGE",
                 "description": "Au cœur de la ville historique, dispensaire des XVIème et XVIIIème siècle, donnant sur un parc.",
                 "adresse": "20 rue des Dames 15000 Aurillac",
                 "telephone": "04 71 62 05 99",
@@ -734,6 +772,7 @@
             },
             "properties": {
                 "nom": "Le Cambon",
+                "name": "Le Cambon",
                 "description": "Maison à la campagne, située à une dizaine de minutes d'Aurillac",
                 "adresse": ", Le Cambon 15130 Arpajon-sur-Cère",
                 "telephone": "06 36 67 65 49",
@@ -753,6 +792,7 @@
             },
             "properties": {
                 "nom": "CHRISTIANE LAMIOT",
+                "name": "CHRISTIANE LAMIOT",
                 "description": "Au pied des Monts du Cantal, aux portes d'Aurillac, dans un paysage arboré, Christiane et Michel vous proposent 1 chambre d'hôtes.",
                 "adresse": "381 Impasse de la Granière, lieu dit LA GRANIERE 15130 Giou-de-Mamou",
                 "telephone": "06 43 05 05 15",
@@ -772,6 +812,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes  \"La Maison\"",
+                "name": "Chambre d'hôtes  \"La Maison\"",
                 "description": "Située au cœur du Cantal près d'Aurillac et de ses montagnes, nous vous accueillerons dans une maison de maître datant de 1828 et restaurée.",
                 "adresse": ", Le Bourg 15130 Giou-de-Mamou",
                 "telephone": "04 71 64 51 55",
@@ -791,6 +832,7 @@
             },
             "properties": {
                 "nom": "\"Les 4 Saisons\"",
+                "name": "\"Les 4 Saisons\"",
                 "description": "Maison 1900 située à Mandailles au coeur du Massif Cantalien (versant Sud du Puy Mary).",
                 "adresse": "5 rue de la remise, Larmandie 15590 Mandailles-Saint-Julien",
                 "telephone": "04 71 47 93 81",
@@ -810,6 +852,7 @@
             },
             "properties": {
                 "nom": "Chambres et Table d'Hôtes de Massigoux",
+                "name": "Chambres et Table d'Hôtes de Massigoux",
                 "description": "Chambres et Table d’hôtes de Massigoux : au calme, en pleine campagne à 4 min du centre-ville, dans une ancienne ferme rénovée.",
                 "adresse": ", Chemin de Massigoux 15000 Aurillac",
                 "telephone": "06 82 90 12 68",
@@ -829,6 +872,7 @@
             },
             "properties": {
                 "nom": "Chez Denise - Chambres et table d'hôtes",
+                "name": "Chez Denise - Chambres et table d'hôtes",
                 "description": "Depuis 26 ans, Denise vous accueille dans une maison de caractère située sur l’Aubrac, à 13km de Chaudes-Aigues, 20 km de Laguiole, à deux pas du plateau de l'Aubrac et de la vallée de la Truyère. Idéalement située pour visiter la région.",
                 "adresse": "Esclauzet 15110 Lieutadès",
                 "telephone": "06 12 28 14 89",
@@ -848,6 +892,7 @@
             },
             "properties": {
                 "nom": "L'Oustar de Tougnini  - Chambres d'hôtes",
+                "name": "L'Oustar de Tougnini  - Chambres d'hôtes",
                 "description": "Ghislaine et Luc vous souhaitent la bienvenue dans cette grange-étable de Margeride, entièrement rénovée.\r\n4 Chambres de 1 à 4 pers. dont une accessible aux personnes à mobilité réduite (fauteuils). Capacité 12 personnes.\r\nDouche et WC dans les chambres.",
                 "adresse": "Trailus 1 le Mût 15320 Ruynes-en-Margeride",
                 "telephone": "04 71 23 46 42",
@@ -867,6 +912,7 @@
             },
             "properties": {
                 "nom": "La Frêneraie - Chambres d'hôtes",
+                "name": "La Frêneraie - Chambres d'hôtes",
                 "description": "Dans un petit village à 1160m d'altitude, au coeur du parc des volcans d'Auvergne et des pistes de ski et des chemins de randonnées, Jocelyne et Michel vous accueillent dans leur maison de caractère où règnent chaleur et convivialité.",
                 "adresse": "6 rue de Ribeyrol 15430 Paulhac",
                 "telephone": "04 71 73 09 38",
@@ -886,6 +932,7 @@
             },
             "properties": {
                 "nom": "Auberge de l'Epie - Chambres d'Hôtes et auberge",
+                "name": "Auberge de l'Epie - Chambres d'Hôtes et auberge",
                 "description": "Maryline et Pierrot vous accueillent dans leur auberge de 1806 entièrement rénovée au charme atypique avec vue sur la montagne, idéale pour des vacances au calme.",
                 "adresse": "La Sagnette 15430 Paulhac",
                 "telephone": "04 71 20 65 22",
@@ -905,6 +952,7 @@
             },
             "properties": {
                 "nom": "Auberge de l'Astrassadou - Chambres d'Hôtes et auberge",
+                "name": "Auberge de l'Astrassadou - Chambres d'Hôtes et auberge",
                 "description": "Bienvenue à L’Astrassadou, une auberge pas tout à fait comme les autres…\r\nSituée à 1 050 mètres d’altitude, dans le petit village de Rézentières, notre maison vous ouvre ses portes pour une pause nature au cœur du Cantal.",
                 "adresse": "6 rue de la Laiterie 15170 Rézentières",
                 "telephone": "04 71 20 10 18",
@@ -924,6 +972,7 @@
             },
             "properties": {
                 "nom": "ARTIS Louis et Elise - \"Les Cascades\" - Chambres et table d'hôte",
+                "name": "ARTIS Louis et Elise - \"Les Cascades\" - Chambres et table d'hôte",
                 "description": "Dans la magnifique vallée de Brezons au pied du Plomb du Cantal dans un confort et un calme parfaits, 5 chambres d'hôtes ont été aménagées dans une ancienne auberge.",
                 "adresse": "Lustrande 15230 Brezons",
                 "telephone": "04 71 73 41 51",
@@ -943,6 +992,7 @@
             },
             "properties": {
                 "nom": "La Maison d'Adélaïde - Chambres d'Hôtes",
+                "name": "La Maison d'Adélaïde - Chambres d'Hôtes",
                 "description": "La Maison d ’Adélaïde est idéalement située dans un ancien hôtel particulier du XIXème au coeur du centre historique de St-Flour, proche de la cathédrale St-Pierre et de la Halle aux bleds. Accueil randonneurs et cyclistes. Table d'hôtes sur réservation.",
                 "adresse": "12, rue de la Rollandie 15100 Saint-Flour",
                 "telephone": "04 71 73 96 50",
@@ -962,6 +1012,7 @@
             },
             "properties": {
                 "nom": "La Fontaine de Grégoire - Chambres d'hôtes",
+                "name": "La Fontaine de Grégoire - Chambres d'hôtes",
                 "description": "Cette bâtisse atypique du XVIIIe cache derrière ses murs de surprenantes chambres d’hôtes. Fred et Isabelle ont ici donné libre cours à leurs passions de collectionneurs, décorateurs, artistes et ont ainsi créé un univers.",
                 "adresse": "2 rue de la Croix de Grégoire 15110 Saint-Urcize",
                 "telephone": "04 71 23 20 69",
@@ -981,6 +1032,7 @@
             },
             "properties": {
                 "nom": "Chalmeton Agnès - Chambres d'hôtes",
+                "name": "Chalmeton Agnès - Chambres d'hôtes",
                 "description": "A 3 km de Chaudes-Aigues. Dans une maison de caractère deux chambres\r\navec accès indépendant.",
                 "adresse": "La Fouilhouse 15110 Chaudes-Aigues",
                 "telephone": "04 71 23 58 15",
@@ -1000,6 +1052,7 @@
             },
             "properties": {
                 "nom": "\"Chez Marinette\" - Chambres et table d'hôtes",
+                "name": "\"Chez Marinette\" - Chambres et table d'hôtes",
                 "description": "Pour un séjour de charme entre Aubrac et Margeride, dans un cadre de verdure et de calme, Marinette et Michel vous accueillent dans leur maison où règnent chaleur et convivialité.",
                 "adresse": "3 rue de la Fontaine 15110 Fridefont",
                 "telephone": "04 71 23 51 72",
@@ -1019,6 +1072,7 @@
             },
             "properties": {
                 "nom": "Chassang Céline - Chambres d'hôtes",
+                "name": "Chassang Céline - Chambres d'hôtes",
                 "description": "A 15 km de Chaudes-Aigues. 4 chambres surplombent le Cirque de Mallet, merveilleux site de pêcheurs et randonneurs.",
                 "adresse": "Le belvédère de Mallet 15110 Fridefont",
                 "telephone": "04 71 23 57 00",
@@ -1038,6 +1092,7 @@
             },
             "properties": {
                 "nom": "La Maison de Gilbert - Chambres d'Hôtes",
+                "name": "La Maison de Gilbert - Chambres d'Hôtes",
                 "description": "Offrez-vous une parenthèse de charme à La Maison de Gilbert, au cœur du Cantal et de l'Aubrac. Chambres confortables, petits-déjeuners gourmands, piscine chauffée et jacuzzi vous attendent pour un séjour placé sous le signe de la détente et de la convivia",
                 "adresse": "Lieu dit La Valette 15110 Chaudes-Aigues",
                 "telephone": "06 60 07 27 51",
@@ -1057,6 +1112,7 @@
             },
             "properties": {
                 "nom": "La Ferme des Deux Vallées - Chambres d'hôtes",
+                "name": "La Ferme des Deux Vallées - Chambres d'hôtes",
                 "description": "Pour les amateurs de vacances reposantes. Dans une maison de caractère, un accueil simple et généreux vous fera savourer calme, grands espaces et vous permettra d'organiser vos découvertes et randonnées avec documentation sur place.",
                 "adresse": "4 rue des Forgerons 15110 Fridefont",
                 "telephone": "06 07 88 19 04",
@@ -1076,6 +1132,7 @@
             },
             "properties": {
                 "nom": "Le Moulin du Pont",
+                "name": "Le Moulin du Pont",
                 "description": "Jérôme vous recevra dans un ancien moulin situé à 950 mètres d’altitude, à deux kilomètres seulement de la cité médiévale de Salers. Cinq chambres tout confort dans une maison indépendante sur 1ha de parc très paisible.",
                 "adresse": "Le Pont de Tougouze 15140 Saint-Bonnet-de-Salers",
                 "telephone": "04 71 40 76 55",
@@ -1095,6 +1152,7 @@
             },
             "properties": {
                 "nom": "Les Sources",
+                "name": "Les Sources",
                 "description": "Au pied du plomb du cantal et sur les traces de St Jacques de Compostelle, la maison se situe dans un environnement calme, entourée d'un parc de verdure.",
                 "adresse": "12 Route de la Gare 15800 Saint-Jacques-des-Blats",
                 "telephone": "04 71 47 05 33",
@@ -1114,6 +1172,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Ferme de séjour",
+                "name": "Chambres d'hôtes Ferme de séjour",
                 "description": "Vous pourrez découvrir en pleine campagne et à la ferme, 5 chambres coquettes et spacieuses au décor soigné et différent entre chaque chambre, soit dans la charmante maison de caractère des propriétaires ou dans une annexe restaurée en pierre.",
                 "adresse": "4 Verchalles Soutro 15240 Vebret",
                 "telephone": "04 71 40 21 58",
@@ -1133,6 +1192,7 @@
             },
             "properties": {
                 "nom": "Domaine de Veirières",
+                "name": "Domaine de Veirières",
                 "description": "Isolées dans les estives de la planèze de Trizac, à plus de 1100 mètres d’altitude, les chambres sont aménagées dans deux burons surplombant le lac avec une vue imprenable qui fera le bonheur des passionnés de nature grandiose et préservée...",
                 "adresse": "Domaine de Veirieres, Veirières 15380 Saint-Vincent-de-Salers",
                 "telephone": "04 71 78 66 29",
@@ -1152,6 +1212,7 @@
             },
             "properties": {
                 "nom": "L'Escale de Camille",
+                "name": "L'Escale de Camille",
                 "description": "Monique vous accueille dans une maison du XVIIe entièrement rénovée au cœur de la cité médiévale. 4 chambres grand confort (literie latex naturel) mêlant charme et authenticité confortablement équipées, dont 1 chambre avec mezzanine avec 2 petits lits.",
                 "adresse": "20 rue de Lavergne 15300 Murat",
                 "telephone": "06 10 34 15 96",
@@ -1171,6 +1232,7 @@
             },
             "properties": {
                 "nom": "Monts et Délices",
+                "name": "Monts et Délices",
                 "description": "Cinq chambres spacieuses de grand confort (de 2 à 5 personnes), literie latex naturel, décorées avec soin, au pied du Puy Mary. Cécile & Jacques seront aux petits soins  et feront leur maximum pour que votre séjour reste inoubliable !",
                 "adresse": "6 route de Nozières 15300 Dienne",
                 "telephone": "06 13 70 73 51",
@@ -1190,6 +1252,7 @@
             },
             "properties": {
                 "nom": "La Gaspardine",
+                "name": "La Gaspardine",
                 "description": "Quatre chambres de charme dans une ancienne ferme de caractère de 1844. Terrasse ensoleillée, calme avec vue sur la campagne. Une table d'hôtes est proposée tous les soirs, sauf le dimanche.",
                 "adresse": "20 route du vieux four, Gaspard 15300 La Chapelle-d'Alagnon",
                 "telephone": "04 71 20 01 91",
@@ -1209,6 +1272,7 @@
             },
             "properties": {
                 "nom": "Martine à la maison",
+                "name": "Martine à la maison",
                 "description": "Quatre chambres chez l'habitant dans une ancienne ferme de 1846 entièrement rénovée. Toutes les chambres sont tout confort, équipées de salle de bain ou salle d'eau et WC privatifs. Coin cuisine l'été à votre disposition dans un grand verger.",
                 "adresse": "31 Auzolles-bas 15300 Albepierre-Bredons",
                 "telephone": "04 71 20 00 80",
@@ -1228,6 +1292,7 @@
             },
             "properties": {
                 "nom": "Alta Terra",
+                "name": "Alta Terra",
                 "description": "Ancien hôtel de tourisme de 1920, sur la route du Puy Mary, restauré dans le respect de l'architecture locale et des matériaux proches de la nature. Alta Terra joue la carte du développement durable, en vous offrant un véritable séjour \"au vert\".",
                 "adresse": "Le Pradel, 126 route du Puy Mary 15300 Lavigerie",
                 "telephone": "04 71 20 83 03",
@@ -1247,6 +1312,7 @@
             },
             "properties": {
                 "nom": "Ferme des Prades",
+                "name": "Ferme des Prades",
                 "description": "Maison de Maître (ancien château détruit à la Révolution) dans un parc d'un ha. Demeure de l'Abbé de Pradt, confesseur de Napoléon 1er. Décor de charme, meubles anciens, cuisine traditionnelle et de terroir, suivant le marché et l'humeur de la cuisinière.",
                 "adresse": "Les Prades 15160 Landeyrat",
                 "telephone": "04 71 20 48 17",
@@ -1266,6 +1332,7 @@
             },
             "properties": {
                 "nom": "Ferme de Vazerat",
+                "name": "Ferme de Vazerat",
                 "description": "C'est dans un environnement verdoyant surplombant la vallée de l'Alagnon que Kim et Arthur vous accueillent dans leur ferme fortifiée du XVIe siècle, patrimoine historique de Massiac.",
                 "adresse": "3 ferme de Vazerat 15500 Massiac",
                 "telephone": "04 71 23 03 05",
@@ -1285,6 +1352,7 @@
             },
             "properties": {
                 "nom": "Le Grand Val - Chambres d'hôtes",
+                "name": "Le Grand Val - Chambres d'hôtes",
                 "description": "Aux portes de l’Aubrac, proche de l’A75, notre maison d’hôtes 3* surplombe le lac de Garabit-Grandval, avec une vue magnifique sur le plan d’eau et son barrage.",
                 "adresse": "Grandval 15260 Neuvéglise-sur-Truyère",
                 "telephone": "04 71 23 83 26",
@@ -1304,6 +1372,7 @@
             },
             "properties": {
                 "nom": "Les Volcans",
+                "name": "Les Volcans",
                 "description": "Véronique et Philippe vous accueillent dans un ancien hôtel du 19e siècle restauré dans le charme ancien : ancienne demeure de Jean Pagès Allary, archéologue muratais. Quatre chambres confortables avec salle d'eau et WC privatifs séparés.",
                 "adresse": "23 rue Faubourg Notre-Dame 15300 Murat",
                 "telephone": "04 71 20 25 95",
@@ -1323,6 +1392,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes Chez MaryElise",
+                "name": "Chambre d'hôtes Chez MaryElise",
                 "description": "Maison d'hôtes Chez MaryElise : simplicité, calme , authenticité... Juste l'essentiel pour se ressourcer.",
                 "adresse": "15 rue du Serger 15400 Le Claux",
                 "telephone": "06 45 08 42 63",
@@ -1342,6 +1412,7 @@
             },
             "properties": {
                 "nom": "La Hulottière",
+                "name": "La Hulottière",
                 "description": "Nadine vous accueille dans son petit manoir du 17e siècle. Deux chambres de deux à trois personnes.",
                 "adresse": "Le bourg 15500 Chazelles",
                 "telephone": "04 71 73 51 88",
@@ -1361,6 +1432,7 @@
             },
             "properties": {
                 "nom": "Ferme le Ruisselet - Chambres et table d'hôtes",
+                "name": "Ferme le Ruisselet - Chambres et table d'hôtes",
                 "description": "Aux portes de Saint-Flour à 10 mn de l’A75, le Ruisselet est une ferme vouée à\r\nl’accueil depuis 1976. Florence, la 3ème génération vous accueille et vous fait découvrir les spécialités locales et les bons plats au goût d’antan.",
                 "adresse": "Mazérat - 23, Rue de Ribater 15100 Roffiac",
                 "telephone": "04 71 60 11 33",
@@ -1380,6 +1452,7 @@
             },
             "properties": {
                 "nom": "Le domaine de la Bâtisse - Chambres et table d'hôtes",
+                "name": "Le domaine de la Bâtisse - Chambres et table d'hôtes",
                 "description": "Cécile et Olivier vous accueillent dans leur maison d’hôtes, un ancien corps de ferme rénové, surplombant le lac de retenue du barrage de Grandval.",
                 "adresse": "2, Domaine de la Bâtisse - Grandval 15260 Neuvéglise-sur-Truyère",
                 "telephone": "06 78 78 14 26",
@@ -1399,6 +1472,7 @@
             },
             "properties": {
                 "nom": "Maison d'hôtes et cuisine italienne \"À la Clairière\"",
+                "name": "Maison d'hôtes et cuisine italienne \"À la Clairière\"",
                 "description": "Idéalement située entre volcans d'Auvergne et vallée du Lot, presque au bout d'une petite route qui se perd dans les champs, à 2 km de Marcolès, Petite Cité de Caractère, et à 35 km de Conques, patrimoine mondial de l'Unesco.",
                 "adresse": ", 1,7 km du bourg 15220 Marcolès",
                 "telephone": "06 80 37 62 06",
@@ -1418,6 +1492,7 @@
             },
             "properties": {
                 "nom": "Les Volpilières - Auberge et chambres d'hôtes",
+                "name": "Les Volpilières - Auberge et chambres d'hôtes",
                 "description": "En lisière de la forêt de la Margeride, avec un panorama d'exception, votre séjour aux Volpilières sera des plus agréables.\r\nMaison d’hôtes et auberge rurale - Ch. de 2 à 5 personnes.\r\nChambres récentes tout confort. Douches et wc dans chaque chambre.",
                 "adresse": "Trailus 15320 Ruynes-en-Margeride",
                 "telephone": "04 71 23 48 31",
@@ -1437,6 +1512,7 @@
             },
             "properties": {
                 "nom": "La Maison de Suzanne - Chambres d'hôtes",
+                "name": "La Maison de Suzanne - Chambres d'hôtes",
                 "description": "Vous apprécierez le charme de cette grande bâtisse restaurée avec goût, à quelques min du lac de Garabit-Grandval.\r\n5 chambres de 2 à 4 personnes. Au calme avec accès indépendant. Salle d'eau et WC dans les chambres. Taxe de séjour incluse dans les tarifs.",
                 "adresse": "3 rue de la coste, Faverolles 15320 Val d'Arcomie",
                 "telephone": "06 83 70 57 44",
@@ -1456,6 +1532,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes La Ruche Cantalienne",
+                "name": "Chambres d'hôtes La Ruche Cantalienne",
                 "description": "Chambres d'hôtes dans le bourg paisible de Saint-Étienne-de-Chomeil.",
                 "adresse": "23 route des 3 Tilleuls 15400 Saint-Étienne-de-Chomeil",
                 "telephone": "06 95 23 69 16",
@@ -1475,6 +1552,7 @@
             },
             "properties": {
                 "nom": "A l'étable au naturel",
+                "name": "A l'étable au naturel",
                 "description": "Deux chambres d'hôtes de charme. Chaleureuses et confortables, parquet en bois, pierres apparentes. A quelques kms de notre exploitation  avec nos belles vaches Salers  en agriculture biologique. Petit déjeuner \"Bio\", \"maison\" et varié.",
                 "adresse": "Boulan 15200 Mauriac",
                 "telephone": "04 71 40 57 88",
@@ -1494,6 +1572,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Le Figarelou",
+                "name": "Chambres d'hôtes Le Figarelou",
                 "description": "Maison de caractère datant de 1789. Deux chambres d'hôtes avec vue sur parc, au pied du volcan cantalien et à proximité de la station de sport d'hiver et d'été du Lioran.",
                 "adresse": "Le Muret, 63 route de Salilhes 15800 Thiézac",
                 "telephone": "07 89 21 59 64",
@@ -1513,6 +1592,7 @@
             },
             "properties": {
                 "nom": "Auberge de la Vallée",
+                "name": "Auberge de la Vallée",
                 "description": "L’auberge de la vallée est un lieu authentique et convivial où on savoure une cuisine traditionnelle, et où on peut vernir boire un verre. Une chambre d’hôtes est à disposition pour vos séjours.",
                 "adresse": "1 place St-Laurent 15140 Sainte-Eulalie",
                 "telephone": "06 21 72 38 40",
@@ -1532,6 +1612,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes La Tanière",
+                "name": "Chambres d'hôtes La Tanière",
                 "description": "Venez prendre un moment de détente à La Tanière où vous profiterez d'une de nos chambres et de moments de convivialité.",
                 "adresse": "3 route de Bort 15270 Champs-sur-Tarentaine-Marchal",
                 "telephone": "06 16 86 29 43",
@@ -1551,6 +1632,7 @@
             },
             "properties": {
                 "nom": "Chez Dany",
+                "name": "Chez Dany",
                 "description": "Maison typique du pays de 1900.Dans un bourg campagnard, ambiance familiale, calme - parking - terrasse - Restaurant à 50 m.",
                 "adresse": "33 rue Antonin Frutière 15140 Saint-Bonnet-de-Salers",
                 "telephone": "04 71 69 12 03",
@@ -1570,6 +1652,7 @@
             },
             "properties": {
                 "nom": "Auberge du Pont",
+                "name": "Auberge du Pont",
                 "description": "L'Auberge du Pont vous accueille dans une de ses quatre chambres spacieuses et fonctionnelles.",
                 "adresse": "2 impasse du pont 15140 Saint-Projet-de-Salers",
                 "telephone": "04 71 40 60 28",
@@ -1589,6 +1672,7 @@
             },
             "properties": {
                 "nom": "Château de la Cheyrelle",
+                "name": "Château de la Cheyrelle",
                 "description": "Suite du pavillon de garde du château de la Cheyrelle. C'est une maison indépendante au charme insolite, construite en 1906 d'influence Art nouveau. Suite avec chambre et salle de bain \"à l'ancienne\", ainsi qu'une pièce à vivre dotée d'un poêle à bois.",
                 "adresse": "La Cheyrelle 15300 Dienne",
                 "telephone": "06 83 00 43 34",
@@ -1608,6 +1692,7 @@
             },
             "properties": {
                 "nom": "Maison du Chevalier des Huttes",
+                "name": "Maison du Chevalier des Huttes",
                 "description": "Séjourner à la Maison du Chevalier des Huttes, c’est vivre une expérience humaniste, authentique et gourmande dans l’atmosphère conviviale, intimiste et confortable d’un lieu historique et d’une table d’exception, au cœur d’un environnement unique.",
                 "adresse": "4 passage du Chevalier des Huttes 15800 Vic-sur-Cère",
                 "telephone": "04 71 62 38 51",
@@ -1627,6 +1712,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes l'Estive du Claux",
+                "name": "Chambres d'hôtes l'Estive du Claux",
                 "description": "Chambre et table d'hôtes l'Estive du Claux.",
                 "adresse": "35 Route du Puy Mary 15400 Le Claux",
                 "telephone": "06 75 32 04 96",
@@ -1646,6 +1732,7 @@
             },
             "properties": {
                 "nom": "Château de Lescure - Chambres d'hôtes",
+                "name": "Château de Lescure - Chambres d'hôtes",
                 "description": "Chambres d’hôtes de charme dans une demeure authentique au cœur de la Vallée de Brezons.",
                 "adresse": "3, route de Brezons, Lescure 15230 Saint-Martin-sous-Vigouroux",
                 "telephone": "04 71 73 40 91",
@@ -1665,6 +1752,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Le Clou",
+                "name": "Chambres d'hôtes Le Clou",
                 "description": "Hélène et Cyrille vous invitent à vous ressourcer au Clou, une ferme de montagne bâtie en 1610, située au dessus de Thiézac. Une maison de charme avec vue spectaculaire sur les Monts du Cantal.",
                 "adresse": ", Le Clou 15800 Thiézac",
                 "telephone": "04 71 47 01 45",
@@ -1684,6 +1772,7 @@
             },
             "properties": {
                 "nom": "La Maison Normande",
+                "name": "La Maison Normande",
                 "description": "La Maison Normande vous propose 4 chambres spacieuses et confortables, chacune avec sa salle d'eau privative, dans notre maison récemment rénovée. Un lieu de détente et de partage pour découvrir et explorer le Cantal à son rythme.",
                 "adresse": "2 rue de la Cure, Le Bourg 15590 Saint-Cirgues-de-Jordanne",
                 "telephone": "04 71 48 40 56",
@@ -1703,6 +1792,7 @@
             },
             "properties": {
                 "nom": "Chambre et Table d'Hôtes La Frênette",
+                "name": "Chambre et Table d'Hôtes La Frênette",
                 "description": "Vous adorerez le confort moderne et intimiste de la chambre d'hôtes. Nous serons désireux de partager avec vous notre verte nature et le calme de la campagne.",
                 "adresse": "12 Bis Route du Lavoir, Le Fau 15240 Bassignac",
                 "telephone": "06 82 45 05 40",
@@ -1722,6 +1812,7 @@
             },
             "properties": {
                 "nom": "La Grange",
+                "name": "La Grange",
                 "description": "Dans une ambiance familiale, La Grange propose 5 chambres d’hôtes confortables à Salers, dans le Cantal, chacune équipée d’une salle d’eau privative avec WC. La maison est posée au calme sur une propriété de 2 hectares, à environ 200 mètres des remparts..",
                 "adresse": "1 lieu dit les Prés de Nards 15140 Salers",
                 "telephone": "06 70 19 21 38",
@@ -1741,6 +1832,7 @@
             },
             "properties": {
                 "nom": "La Maison des chats",
+                "name": "La Maison des chats",
                 "description": "",
                 "adresse": "Le bourg 15500 Saint-Mary-le-Plain",
                 "telephone": "04 71 23 07 68",
@@ -1760,6 +1852,7 @@
             },
             "properties": {
                 "nom": "Chez Madame Morin",
+                "name": "Chez Madame Morin",
                 "description": "",
                 "adresse": "15170 Sainte-Anastasie",
                 "telephone": "04 71 20 51 31",
@@ -1779,6 +1872,7 @@
             },
             "properties": {
                 "nom": "Job Hervé",
+                "name": "Job Hervé",
                 "description": "",
                 "adresse": "Chaliac 15500 La Chapelle-Laurent",
                 "telephone": "04 71 73 14 93",
@@ -1798,6 +1892,7 @@
             },
             "properties": {
                 "nom": "Chez Nathalie & Roland",
+                "name": "Chez Nathalie & Roland",
                 "description": "Chambre privative en rez-de-chaussée, chez l'habitant, dans une maison située au calme en campagne à 3 km de Massiac. La chambre peut accueillir 3 personnes maximum . Petit-déjeuner compris à prendre dans la cuisine attenante ou en terrasse.",
                 "adresse": "Lieu-dit Auliadet, 2 route de Tempel 15500 Massiac",
                 "telephone": "06 30 95 62 27",
@@ -1817,6 +1912,7 @@
             },
             "properties": {
                 "nom": "La Verte Salamandre",
+                "name": "La Verte Salamandre",
                 "description": "En Auvergne, au cœur d'Allanche dans le cantal, je vous propose de vous accueillir dans une chambre d'hôtes bois et pierre à la Verte Salamandre. Le logement touristique se situe sur la place de l'église, monument classé au patrimoine historique.",
                 "adresse": "12 place de l'Eglise 15160 Allanche",
                 "telephone": "09 75 68 51 43",
@@ -1836,6 +1932,7 @@
             },
             "properties": {
                 "nom": "L'Eau Berge",
+                "name": "L'Eau Berge",
                 "description": "L’Eau Berge propose ses chambres & table d'hôte d'une capacité de 15 personnes. Nous vous accueillons dans l'ancienne école St-Joseph, décorée de la plaque « Les Justes » rappelant le courage des Sœurs de l’établissement pendant la 2ème Guerre Mondiale.",
                 "adresse": "1 place de l'Eglise 15160 Allanche",
                 "telephone": "06 52 37 74 21",
@@ -1855,6 +1952,7 @@
             },
             "properties": {
                 "nom": "Ferme de Nozerolles",
+                "name": "Ferme de Nozerolles",
                 "description": "Trois chambres d'hôtes dont une chambre familiale, dans une ancienne ferme entièrement restaurée. Chambres d'hôtes situées à proximité de l'autoroute A75 (5 kms) pour une halte sur la route des vacances. Table d'hôtes proposant des spécialités régionales.",
                 "adresse": "Nozerolles 15500 Saint-Mary-le-Plain",
                 "telephone": "04 71 23 05 80",
@@ -1874,6 +1972,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Le Sellier",
+                "name": "Chambres d'hôtes Le Sellier",
                 "description": "Au cœur des \"Dailles\", à 5 km du bourg, 2 chambres d'hôtes au lieu-dit \"Le Sellier\" forment un nid pour se ressourcer, une étape au bout du monde, aux confins de la nature et au milieu des animaux.",
                 "adresse": "5 le Sellier 15240 Antignac",
                 "telephone": "06 71 05 18 74",
@@ -1893,6 +1992,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes du Pontdorg'hôte",
+                "name": "Chambres d'hôtes du Pontdorg'hôte",
                 "description": "Maison agréable où vous passerez un séjour détendu et convivial. À 3 km de la Petite Cité de Caractère® de Laroquebrou, vous êtes déjà aux portes de l’Occitanie.",
                 "adresse": "Le Pont d'Orgon 15150 Laroquebrou",
                 "telephone": "06 63 63 24 94",
@@ -1912,6 +2012,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes de L'EPICERIE DE DIENNE",
+                "name": "Chambres d'hôtes de L'EPICERIE DE DIENNE",
                 "description": "Location de 3 chambres confortables \"de randonneurs\", avec salle de douche et toilettes partagées. Petit déjeuner et dîner possibles sur place.",
                 "adresse": "4 Route de Puy Mary 15300 Dienne",
                 "telephone": "04 71 20 59 84",
@@ -1931,6 +2032,7 @@
             },
             "properties": {
                 "nom": "La Demeure de Cyr",
+                "name": "La Demeure de Cyr",
                 "description": "La Demeure de Cyr, maison de maître de 1859, vous accueille dans ses trois chambres, au cœur du Pays de Salers. Vous pourrez profiter d'un jardin clos de 3000 m².",
                 "adresse": "1 route des Côtes 15140 Saint-Chamant",
                 "telephone": "07 70 10 18 32",
@@ -1950,6 +2052,7 @@
             },
             "properties": {
                 "nom": "Home le Soft",
+                "name": "Home le Soft",
                 "description": "Chambres d 'hôtes de 5 chambres : double à suite pour 15 personnes . \r\nLieu atypique avec salle à manger , salon et terrasse en centre ville de Vic.\r\nCalme et avec vue sur les montagnes . table d 'hôte et bar .\r\nAmoureux motos & vieilles voitures bienvenue !",
                 "adresse": "35 avenue du docteur jean lambert 15800 Vic-sur-Cère",
                 "telephone": "06 42 01 64 38",
@@ -1969,6 +2072,7 @@
             },
             "properties": {
                 "nom": "Au cœur du Volcantal",
+                "name": "Au cœur du Volcantal",
                 "description": "Maison d'Hôtes, Gite et Bien-être à Laveissière. 5 Chambres d'hôtes (capacité maximum de 11 pers.). Tables d'hôtes et paniers pique-nique sur réservation (24h à l'avance). Soins énergétiques et massage corps bien être sur réservation.",
                 "adresse": "15 rue du Puy Griou, Fraisse-Haut 15300 Laveissière",
                 "telephone": "07 49 68 05 00",
@@ -1988,6 +2092,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes auvergnates",
+                "name": "Chambres d'hôtes auvergnates",
                 "description": "Maison de type auvergnat avec deux chiens qui raffolent des câlins.",
                 "adresse": "5 route des Granges, Braconnat 15290 Le Rouget-Pers",
                 "telephone": "06 80 16 02 18",
@@ -2007,6 +2112,7 @@
             },
             "properties": {
                 "nom": "Le Bessou de l'Aubrac - Chambres et table d'hôtes",
+                "name": "Le Bessou de l'Aubrac - Chambres et table d'hôtes",
                 "description": "Au cœur du Parc Naturel Régional de l’Aubrac dans le Sud du Cantal, aux croisements de l’Aveyron et de la Lozère, pour les admirateurs de grands espaces, d’air pur et les fins gourmets.",
                 "adresse": "La Borie de Bessou 15110 Saint-Urcize",
                 "telephone": "06 43 01 93 00",
@@ -2026,6 +2132,7 @@
             },
             "properties": {
                 "nom": "Le Tromp l'œil - Chambres d'hôtes",
+                "name": "Le Tromp l'œil - Chambres d'hôtes",
                 "description": "Chambre d'hôte, multiservice, bar-restaurant, épicerie et dépôt de pain.",
                 "adresse": "Le Bourg 15220 Vitrac",
                 "telephone": "04 71 62 94 55",
@@ -2045,6 +2152,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes Chez De Vergne",
+                "name": "Chambre d'hôtes Chez De Vergne",
                 "description": "Quiétude, rusticité et confort à 1000m d'altitude au milieu des vaches. Quatre chambres d'hôtes labellisée \"Nattitude\".",
                 "adresse": ", Chez de Vergne 15190 Chanterelle",
                 "telephone": "06 86 81 09 23",
@@ -2064,6 +2172,7 @@
             },
             "properties": {
                 "nom": "La Ruche",
+                "name": "La Ruche",
                 "description": "Dans un hameau à 5 km de Mauriac et 3 km des gorges de la Dordogne, gîte dans une grange indépendante.",
                 "adresse": "3 chemin des Abeilles, La Besse 15200 Mauriac",
                 "telephone": "04 71 69 09 30",
@@ -2083,6 +2192,7 @@
             },
             "properties": {
                 "nom": "Chambres et table d'hôtes Logis du Lac Madic",
+                "name": "Chambres et table d'hôtes Logis du Lac Madic",
                 "description": "Cécile et Laurent vous accueillent dans leur grange réaménagée en logis pour des séjours de découvertes et de dépaysement \"au-VERT-gnat\" . Soirées étapes pour les commerciaux en semaine ou séminaires.",
                 "adresse": "72 rue des Chabannes 15210 Madic",
                 "telephone": "07 81 89 41 13",
@@ -2102,6 +2212,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes La Grange de l'Abille",
+                "name": "Chambre d'hôtes La Grange de l'Abille",
                 "description": "Ancienne grange complétement rénovée de façon éco-responsable. A 10 min de Riom-ès-Montagnes, 20 min du Puy Mary, 40 min de la station du Lioran et celle de Super Besse.",
                 "adresse": ", 1 la Bille 15400 Marchastel",
                 "telephone": "06 52 80 22 84",
@@ -2121,6 +2232,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes Jardins Utiles",
+                "name": "Chambre d'hôtes Jardins Utiles",
                 "description": "Maison au coeur du village d'Apchon. Simple et authentique. Salle d'eau commune aux voyageurs. Intérieur chaleureux.",
                 "adresse": "1 rue du Bailli 15400 Apchon",
                 "telephone": "06 72 32 63 36",
@@ -2140,6 +2252,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôtes de Curières",
+                "name": "Chambre d'hôtes de Curières",
                 "description": "Mathilde et Simon vous souhaite la bienvenue dans notre chambre d’hôtes à Curières. Datant du XVIe siècle, cette maison de caractère possède un parc paysager de 8000 m2 avec une vue sur le Puy Mary, le Puy de la Tourte et le Peyre Arse.",
                 "adresse": ", Curières 15400 Cheylade",
                 "telephone": "07 65 73 82 86",
@@ -2159,6 +2272,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Le Sécadou",
+                "name": "Chambres d'hôtes Le Sécadou",
                 "description": "Notre maison de 1808, typique de la Châtaigneraie, se trouve dans un village d'un peu moins de 500 habitants. Elle a été totalement rénovée en 2018 offrant 3 chambres d'hôtes. Depuis 2025 nous avons créé une dépendance avec une suite familiale.",
                 "adresse": "2 chemin des Sources 15120 Ladinhac",
                 "telephone": "06 79 83 21 08",
@@ -2178,6 +2292,7 @@
             },
             "properties": {
                 "nom": "Plantes et Sabots",
+                "name": "Plantes et Sabots",
                 "description": "Véronique et Emmanuel  vous accueillent sur leur ferme BIO pour un séjour au calme, au coeur du \"pays vert\" avec vue sur les montagnes.",
                 "adresse": "13 Chameyrac 15700 Barriac-les-Bosquets",
                 "telephone": "06 19 38 97 26",
@@ -2197,6 +2312,7 @@
             },
             "properties": {
                 "nom": "Le Clos Joli",
+                "name": "Le Clos Joli",
                 "description": "Accueil chaleureux dans une grande maison en pleine nature, avec un jardin et une vue magnifique, dans un petit village situé sur la RN122 direction le Lioran (station de ski), ainsi qu'à 5 minutes de la A75. Animaux acceptés*",
                 "adresse": "36 rue de la Charirade 15500 Molompize",
                 "telephone": "06 44 85 85 49",
@@ -2216,6 +2332,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes L'Entre-Deux",
+                "name": "Chambres d'hôtes L'Entre-Deux",
                 "description": "Vous souhaitez vous poser pour une nuit ou plus afin de découvrir le village de Saint-Santin-de-Maurs et ses visites aux alentours ?",
                 "adresse": "8 place des deux Églises 15600 Saint-Santin-de-Maurs",
                 "telephone": "04 71 47 60 78",
@@ -2235,6 +2352,7 @@
             },
             "properties": {
                 "nom": "L'Espalière",
+                "name": "L'Espalière",
                 "description": "L'Espalière, chambres d'hôtes au pied des Monts du Cantal, au coeur de la vallée du Mars avec vue sur le Puy Mary.",
                 "adresse": "10, La Peubrelie 15380 Le Falgoux",
                 "telephone": "06 65 50 83 21",
@@ -2254,6 +2372,7 @@
             },
             "properties": {
                 "nom": "La Fermette de Loucheyre",
+                "name": "La Fermette de Loucheyre",
                 "description": "Chambre d'hôtes. Entrée indépendante pour les hôtes et un espace dédié.",
                 "adresse": "5 rue des Estives 15190 Saint-Amandin",
                 "telephone": "06 99 57 41 99",
@@ -2273,6 +2392,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Equi Cantal",
+                "name": "Chambres d'hôtes Equi Cantal",
                 "description": "Chambre d'hôtes en demi-pension.",
                 "adresse": "4, le Reversin 15190 Montboudif",
                 "telephone": "07 70 79 67 10",
@@ -2292,6 +2412,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Les Sentiers du Lac",
+                "name": "Chambres d'hôtes Les Sentiers du Lac",
                 "description": "Besoin de vous ressourcer ? Venez vous évader à la maison, dans un lieu bucolique, où vous pourrez vous promener, vous baigner ou skier selon les saisons. Le passage du GR30 est à 1km. Nous proposons 2 chambres d'hôtes avec petit-déjeuner inclus.",
                 "adresse": "10 Les Roussilles 15270 Trémouille",
                 "telephone": "06 89 56 24 26",
@@ -2311,6 +2432,7 @@
             },
             "properties": {
                 "nom": "Le Miraillet",
+                "name": "Le Miraillet",
                 "description": "Chambre d'hôtes avec une capacité de 6 personnes à SAINT-ILLIDE",
                 "adresse": "4 rue du Foirail 15310 Saint-Illide",
                 "telephone": "06 45 25 85 06",
@@ -2330,6 +2452,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôtes Feignon",
+                "name": "Chambres d'hôtes Feignon",
                 "description": "Chambre d'hôtes avec une capacité de 4 personnes à SAINT-MARTIN-VALMEROUX",
                 "adresse": "13 route de Bassierou, Le Theil 15140 Saint-Martin-Valmeroux",
                 "telephone": "06 30 04 24 52",
@@ -2349,6 +2472,7 @@
             },
             "properties": {
                 "nom": "Château de la Vigne",
+                "name": "Château de la Vigne",
                 "description": "Chambre d'hôtes avec une capacité de 8 personnes dans le CHÂTEAU DE LA VIGNE.",
                 "adresse": "La Vigne 15700 Ally",
                 "telephone": "04 71 69 00 20",
@@ -2368,6 +2492,7 @@
             },
             "properties": {
                 "nom": "Les Nuits de Vieillespeze",
+                "name": "Les Nuits de Vieillespeze",
                 "description": "4 Chambre d’hôtes pour une capacité maximum de 12 personnes",
                 "adresse": "6 Vieillespeze 15140 Saint-Projet-de-Salers",
                 "telephone": "06 86 16 43 97",
@@ -2387,6 +2512,7 @@
             },
             "properties": {
                 "nom": "Château de Longevergne",
+                "name": "Château de Longevergne",
                 "description": "Au beau milieu de la vallée du Mars, trône le château de Longevergne. A taille humaine, daté du XIIIe siècle, il en impose par son charme si particulier, son architecture néo-médiévale et son style troubadour. Chambres d’hôtes dans un mobilier d’époque.",
                 "adresse": "6 lieu-dit Longevergne 15380 Anglards-de-Salers",
                 "telephone": "06 22 64 57 74",
@@ -2406,6 +2532,7 @@
             },
             "properties": {
                 "nom": "Les chambres du Saladou - Chambres d'Hôtes",
+                "name": "Les chambres du Saladou - Chambres d'Hôtes",
                 "description": "Au bout du Cantal, aux portes de la Lozère, entre Aubrac et Margeride, notre ancienne ferme en pierre vous accueille à Val d'Arcomie, le village aux 7 clochers. Calme, nature et grand ciel bleu garantis !",
                 "adresse": "6-Le Saladou de Saint-Just 15320 Val d'Arcomie",
                 "telephone": "04 71 73 70 77",
@@ -2425,6 +2552,7 @@
             },
             "properties": {
                 "nom": "Chambres d’hôtes Cresta Domi",
+                "name": "Chambres d’hôtes Cresta Domi",
                 "description": "Vous serez accueillis dans la vallée de Cheylade avec vue imprenable sur le Puy Mary. Des chambres confortables et un grand jardin ombragé au milieu des prés sont propices à un temps de détente et comme point de départ pour de nombreuses activités.",
                 "adresse": "1 chemin du Chambon, Le Chambon 15400 Cheylade",
                 "telephone": "07 87 04 65 44",
@@ -2444,6 +2572,7 @@
             },
             "properties": {
                 "nom": "Chambre chez l'Habitant - Le Havre de Paix",
+                "name": "Chambre chez l'Habitant - Le Havre de Paix",
                 "description": "Sur le Tour des Vaches rouges, chambres d'hôtes : 2 chambres traversantes : 1 chambre 2 pers. et 1 chambre 2 pers.",
                 "adresse": "1 Rue du bois de la Mauve, Romaniargues 15160 Allanche",
                 "telephone": "06 62 83 55 91",
@@ -2463,6 +2592,7 @@
             },
             "properties": {
                 "nom": "Chambres d'Hôtes \"Vacances à la Ferme Fruitée\"",
+                "name": "Chambres d'Hôtes \"Vacances à la Ferme Fruitée\"",
                 "description": "Bonjour, la ferme fruitée aime à vivre en harmonie avec la nature ; elle vous invite à partager cette belle aventure.",
                 "adresse": "Séverac 15170 Neussargues-Moissac",
                 "telephone": "06 45 35 07 51",
@@ -2482,6 +2612,7 @@
             },
             "properties": {
                 "nom": "Imago",
+                "name": "Imago",
                 "description": "Situé à Sainte-Eulalie, l’hébergement chambres d'hôtes Imago met à votre disposition 2 chambres, une connexion Wi-Fi gratuite et offre une vue sur la montagne. Il comprend un jardin et un parking privé gratuit.",
                 "adresse": "3 rue des Abeilles, Moncelle 15140 Sainte-Eulalie",
                 "telephone": "",
@@ -2501,6 +2632,7 @@
             },
             "properties": {
                 "nom": "Chambre d'hôte Genestal",
+                "name": "Chambre d'hôte Genestal",
                 "description": "Chambre d'hôtes , capacité 2 pers, dans une authentique maison auvergnate, construite en 1788, au cœur d'un petit hameau situé dans la belle Vallée du Mars à 25 mn en voiture du Puy Mary (Cantal). ",
                 "adresse": "37 route Saint-Pierre, La Moréthie 15380 Le Vaulmier",
                 "telephone": "0033 6 07 74 61 91",
@@ -2520,6 +2652,7 @@
             },
             "properties": {
                 "nom": "Au Relais de Poste",
+                "name": "Au Relais de Poste",
                 "description": "5 chambres toute équipés : \r\n\r\nLit double 160x200\r\nLit simple 90x190\r\nTélévisions 80cm\r\nClimatisée\r\nAccès internet gratuit par wifi\r\nToilettes séparés\r\nGrandes salle de bain avec douche à l'italienne\r\nParking privée et sur vidéo surveillance",
                 "adresse": "1 rue de la xaintrie, le relais de poste 15700 Ally",
                 "telephone": "06 79 56 65 62",
@@ -2539,6 +2672,7 @@
             },
             "properties": {
                 "nom": "Le domaine de Belinay - Chambres et table d'hôtes",
+                "name": "Le domaine de Belinay - Chambres et table d'hôtes",
                 "description": "L'établissement dispose de 5 chambres d’hôtes et d’une table d’hôtes conviviale.",
                 "adresse": "Belinay 15430 Paulhac",
                 "telephone": "06 38 93 98 06",
@@ -2558,6 +2692,7 @@
             },
             "properties": {
                 "nom": "3 chambres d'hôtes, Besson, à Lieutadès en Aubrac",
+                "name": "3 chambres d'hôtes, Besson, à Lieutadès en Aubrac",
                 "description": "Dans le Parc Naturel Régional de l'Aubrac, à 930 mètres d'altitude, trois chambres et tables d’hôtes dans une maison de 1662 au charme authentique.",
                 "adresse": "2 Route de Chaudes-Aigues, Le bourg 15110 Lieutadès",
                 "telephone": "06 78 04 13 22",
@@ -2577,6 +2712,7 @@
             },
             "properties": {
                 "nom": "La Montagne de jeux",
+                "name": "La Montagne de jeux",
                 "description": "La Montagne de Jeux, notre maison d’hôtes ludique près de Salers : posez vos valises et jouez ! Nous vous accueillons en chambres d'hôtes ou en immersion complète autour du jeu de société. Notre ludothèque compte des centaines de jeux pour tous âges.",
                 "adresse": "9 Barri Negre 15140 Saint-Martin-Valmeroux",
                 "telephone": "06 32 09 09 27",
@@ -2590,31 +2726,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    2.785152,
-                    45.278772
-                ]
-            },
-            "properties": {
-                "nom": "Manoir de la Maillonchère",
-                "description": "Le Manoir de La Maillonchère et ses quatre chambres d'hôtes de charme, avec salles de douche et toilettes privées, vous transportent dans l'ambiance d'une demeure séculaire de la fin du XIXe siècle, riche de ses éléments architecturaux préservés.",
-                "adresse": "1 Le Lessard 15190 Saint-Bonnet-de-Condat",
-                "telephone": "07 88 23 74 12",
-                "email": "la.bastin@laposte.net",
-                "site_web": "",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/186/123/43940794.jpeg"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     2.870653,
                     45.109614
                 ]
             },
             "properties": {
                 "nom": "Le Manoir de Murat",
+                "name": "Le Manoir de Murat",
                 "description": "Bienvenue au Manoir de Murat, une bâtisse de caractère entièrement rénovée, alliant authenticité et élégance au centre de la cité médiévale de Murat.\r\nCamille vous ouvre les portes de sa maison d’hôtes pour une parenthèse chaleureuse en Auvergne.",
                 "adresse": "12 avenue du Docteur Louis Mallet 15300 Murat",
                 "telephone": "06 16 52 17 93",
@@ -2634,6 +2752,7 @@
             },
             "properties": {
                 "nom": "Chambres d'hôte Bagnac",
+                "name": "Chambres d'hôte Bagnac",
                 "description": "Nichée au creux de la vallée du Mars, une authentique maison de pierres et de bois.",
                 "adresse": "1 Lieu Dit Le Pre Soubrau 15380 Anglards-de-Salers",
                 "telephone": "06 10 39 22 23",
@@ -2653,6 +2772,7 @@
             },
             "properties": {
                 "nom": "Château de la Cheyrelle - Chambre d'hôtes Perle",
+                "name": "Château de la Cheyrelle - Chambre d'hôtes Perle",
                 "description": "Située au rez-de-montagne du château et disposant d’un accès direct au living, la suite « Perle » se distingue par son caractère spacieux.\r\nTrès lumineuse, elle bénéficie d’une triple exposition.",
                 "adresse": "1 Chemin de la Cheyrelle 15300 Dienne",
                 "telephone": "06 83 00 43 34",
@@ -2672,6 +2792,7 @@
             },
             "properties": {
                 "nom": "Château de la Cheyrelle - Chambre d'hôtes Serpentine",
+                "name": "Château de la Cheyrelle - Chambre d'hôtes Serpentine",
                 "description": "Située au rez-de-montagne du château, la chambre « Serpentine », et la tour attenante qui accueille la salle de bain, bénéficie d’un accès direct au living, domine la terrasse et offre une vue dégagée sur la vallée de la Santoire et le village de Dienne.",
                 "adresse": "1 Chemin de la Cheyrelle 15300 Dienne",
                 "telephone": "06 83 00 43 34",
@@ -2691,6 +2812,7 @@
             },
             "properties": {
                 "nom": "Château de la Rodde - Chambres d'hôtes",
+                "name": "Château de la Rodde - Chambres d'hôtes",
                 "description": "Niché au cœur de la Châtaigneraie Cantalienne, le château de la Rodde, datant du XIVème siècle, vous accueille dans un environnement paisible propice à la détente.",
                 "adresse": "La Rodde 15120 Lacapelle-del-Fraisse",
                 "telephone": "04 71 48 64 20",
@@ -2710,6 +2832,7 @@
             },
             "properties": {
                 "nom": "Les Garçons Vieillevie - Chambres d'hôtes",
+                "name": "Les Garçons Vieillevie - Chambres d'hôtes",
                 "description": "Vos hôtes Brian et Erik, vous accueillent dans leurs chambres d'hôtes et leur restaurant. Nos chambres sont aménagées tout confort.  Dans notre restaurant, vous pouvez profiter de plats locaux préparés avec amour et attention.",
                 "adresse": "70 route des Gabariers 15120 Vieillevie",
                 "telephone": "06 86 66 78 15",
