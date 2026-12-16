@@ -706,26 +706,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    3.021465,
-                    44.724287
-                ]
-            },
-            "properties": {
-                "nom": "Gîte \"Les Cailloux\"",
-                "name": "Gîte \"Les Cailloux\"",
-                "description": "Une maison chaleureuse, pour 12 personnes, au cœur du plateau de l'Aubrac, excellent pour des vacances en famille, entre amis... Repos assuré !",
-                "adresse": "Lieu-dit Ventajoux 15110 Saint-Urcize",
-                "telephone": "06 65 78 19 78",
-                "email": "les.cailloux15@gmail.com",
-                "site_web": "https://giteslescailloux.com/fr",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/181/66/37175989.jpg"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     3.007107,
                     44.820863
                 ]
@@ -938,7 +918,7 @@
                 "telephone": "07 81 40 22 40",
                 "email": "domaineduviaduc15@hotmail.com",
                 "site_web": "https://www.domaineduviaduc.fr/",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/106/105/37710186.jpg"
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/53/36/43983925.jpg"
             }
         },
         {
