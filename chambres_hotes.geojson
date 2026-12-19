@@ -2406,26 +2406,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    2.662422,
-                    45.404574
-                ]
-            },
-            "properties": {
-                "nom": "Chambres d'hôtes Les Sentiers du Lac",
-                "name": "Chambres d'hôtes Les Sentiers du Lac",
-                "description": "Besoin de vous ressourcer ? Venez vous évader à la maison, dans un lieu bucolique, où vous pourrez vous promener, vous baigner ou skier selon les saisons. Le passage du GR30 est à 1km. Nous proposons 2 chambres d'hôtes avec petit-déjeuner inclus.",
-                "adresse": "10 Les Roussilles 15270 Trémouille",
-                "telephone": "06 89 56 24 26",
-                "email": "",
-                "site_web": "",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/149/27/25041813.jpg"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     2.3151,
                     45.061477
                 ]
@@ -2839,6 +2819,26 @@
                 "email": "info@lesgarconsvieillevie.com",
                 "site_web": "https://lesgarconsvieillevie.fr/fr",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/79/198/43501135.jpg"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.545063,
+                    45.341056
+                ]
+            },
+            "properties": {
+                "nom": "Chambre d'hôtes Charme Cantalien",
+                "name": "Chambre d'hôtes Charme Cantalien",
+                "description": "",
+                "adresse": "2 rue Jacques de Chabannes 15240 Antignac",
+                "telephone": "06 64 02 81 95",
+                "email": "jerome.juillard@sfr.fr",
+                "site_web": "",
+                "photo": ""
             }
         }
     ]
