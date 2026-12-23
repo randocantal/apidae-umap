@@ -1686,26 +1686,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    2.6247,
-                    44.980125
-                ]
-            },
-            "properties": {
-                "nom": "Maison du Chevalier des Huttes",
-                "name": "Maison du Chevalier des Huttes",
-                "description": "Séjourner à la Maison du Chevalier des Huttes, c’est vivre une expérience humaniste, authentique et gourmande dans l’atmosphère conviviale, intimiste et confortable d’un lieu historique et d’une table d’exception, au cœur d’un environnement unique.",
-                "adresse": "4 passage du Chevalier des Huttes 15800 Vic-sur-Cère",
-                "telephone": "04 71 62 38 51",
-                "email": "contact@maisonduchevalierdeshuttes.com",
-                "site_web": "https://maisonduchevalierdeshuttes.com",
-                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/162/122/20871842.jpg"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     2.707838,
                     45.163009
                 ]
