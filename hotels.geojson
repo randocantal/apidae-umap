@@ -1920,6 +1920,26 @@
                 "site_web": "",
                 "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/182/213/43898294.jpg"
             }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.389733,
+                    44.856303
+                ]
+            },
+            "properties": {
+                "nom": "Hôtel Le Castanea",
+                "name": "Hôtel Le Castanea",
+                "description": "Associé à son restaurant bistronomique, Le Castanea est un petit hôtel de charme qui respire la quiétude au sein même du paisible village de\r\nRoannes-Saint-Mary.",
+                "adresse": "8 place de la Mairie 15220 Roannes-Saint-Mary",
+                "telephone": "04 71 49 28 01",
+                "email": "reservation@latabledekara.fr",
+                "site_web": "https://www.latabledekara.fr",
+                "photo": "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/170/228/44033194.jpg"
+            }
         }
     ]
 }
